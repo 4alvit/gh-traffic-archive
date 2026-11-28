@@ -129,6 +129,26 @@ Standard library only; Python 3.10+. Auth resolution: `GITHUB_TOKEN` (or
 `GH_TOKEN`) first, then the `gh` CLI session. A token is never written to disk,
 logged, or committed.
 
+## Viewing the numbers
+
+The archive is the one layer with no hosted dashboard, so `report.py` renders a
+single self-contained page — no server, no CDN, no network:
+
+```bash
+python3 report.py                          # from the checked-in archive
+python3 report.py --cf-json cf-hosts.json  # embed a Cloudflare snapshot
+open report.html                           # macOS
+```
+
+`report.html` is generated, not committed. To embed Cloudflare numbers, pass a
+JSON list of `{"host", "views", "visitors"}` objects; without it the page lists
+the four Cloudflare sites and links to the dashboard instead. Loopback hosts are
+filtered out — those hits are local verification, not an audience.
+
+The daily workflow also builds the page and uploads it as the
+`traffic-dashboard` artifact (30-day retention), so a fresh version is available
+even without a local checkout.
+
 ## Known limitations
 
 * **14-day cliff.** Any downtime longer than 14 days permanently loses the

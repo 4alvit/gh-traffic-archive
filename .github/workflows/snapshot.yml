@@ -63,6 +63,16 @@ jobs:
           echo "::error::Could not push the archive after 3 attempts."
           exit 1
 
+      - name: Build the dashboard artifact
+        run: python3 report.py
+
+      - name: Upload the dashboard
+        uses: actions/upload-artifact@v4
+        with:
+          name: traffic-dashboard
+          path: report.html
+          retention-days: 30
+
       - name: Job summary
         if: always()
         run: |
