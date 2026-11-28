@@ -1,0 +1,28 @@
+# The data files ARE the point — do not ignore traffic/*.json.
+# Explicitly keep them if a broad ignore rule is ever added:
+!traffic/
+!traffic/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python-version
+
+# Secrets — never commit a token
+.env
+.env.*
+*.pem
+*.key
+token*.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local scratch
+*.log
+tmp/

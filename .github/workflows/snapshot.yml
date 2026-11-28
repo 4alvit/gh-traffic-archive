@@ -1,0 +1,74 @@
+name: traffic snapshot
+
+on:
+  schedule:
+    # 03:17 UTC daily — after GitHub has finalised the previous day (UTC).
+    # Off-the-hour on purpose: top-of-hour crons are the slowest to start.
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: traffic-snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Require the traffic token
+        env:
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: |
+          if [ -z "${TRAFFIC_TOKEN}" ]; then
+            echo "::error::Repository secret TRAFFIC_TOKEN is missing or empty."
+            echo "Traffic endpoints need Administration:read on all four owners; a workflow GITHUB_TOKEN is scoped to this repo only and would 403 everywhere."
+            echo "Create a fine-grained PAT and add it at:"
+            echo "  https://github.com/4alvit/gh-traffic-archive/settings/secrets/actions/new"
+            exit 1
+          fi
+
+      - name: Snapshot traffic
+        env:
+          GITHUB_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: python3 snapshot.py --require-token
+
+      - name: Commit archive
+        run: |
+          set -euo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add traffic/
+          if git diff --cached --quiet; then
+            echo "No archive changes; nothing to commit."
+            exit 0
+          fi
+          git commit -m "snapshot: $(date -u +%Y-%m-%d) traffic upsert [skip ci]"
+          # Race-safe publish: replay onto whatever landed while we were collecting.
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              echo "Pushed on attempt ${attempt}."
+              exit 0
+            fi
+            echo "Push attempt ${attempt} failed; retrying after rebase."
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 5))
+          done
+          echo "::error::Could not push the archive after 3 attempts."
+          exit 1
+
+      - name: Job summary
+        if: always()
+        run: |
+          {
+            echo "### Archived traffic (last 14 days present in the archive)"
+            echo '```'
+            python3 snapshot.py --summary | tail -n 6 || echo "summary unavailable"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
