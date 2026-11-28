@@ -61,7 +61,7 @@
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-11-28T03:58:09+00:00"
+        "lastSyncedAt": "2026-11-28T05:36:48+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -182,7 +182,7 @@
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-11-28T03:58:10+00:00"
+        "lastSyncedAt": "2026-11-28T05:36:49+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -303,7 +303,7 @@
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-11-28T03:58:10+00:00"
+        "lastSyncedAt": "2026-11-28T05:36:49+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -424,7 +424,7 @@
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-11-28T03:58:11+00:00"
+        "lastSyncedAt": "2026-11-28T05:36:50+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -545,7 +545,7 @@
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-11-28T03:58:12+00:00"
+        "lastSyncedAt": "2026-11-28T05:36:51+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -666,7 +666,7 @@
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-11-28T03:58:12+00:00"
+        "lastSyncedAt": "2026-11-28T05:36:51+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -787,7 +787,7 @@
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-11-28T03:58:13+00:00"
+        "lastSyncedAt": "2026-11-28T05:36:52+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -908,7 +908,7 @@
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-11-28T03:58:14+00:00"
+        "lastSyncedAt": "2026-11-28T05:36:52+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -1029,7 +1029,7 @@
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-11-28T03:58:15+00:00"
+        "lastSyncedAt": "2026-11-28T05:36:53+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -1150,7 +1150,7 @@
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-11-28T03:58:15+00:00"
+        "lastSyncedAt": "2026-11-28T05:36:53+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -1212,5 +1212,18 @@
       }
     }
   },
-  "updatedAt": "2026-11-28T03:58:15+00:00"
+  "reposKnown": [
+    "open-ott-play/.github",
+    "open-ott-play/ottplay-android",
+    "open-ott-play/ottplay-control-server",
+    "open-ott-play/ottplay-core",
+    "open-ott-play/ottplay-foss",
+    "open-ott-play/ottplay-lg",
+    "open-ott-play/ottplay-roku",
+    "open-ott-play/ottplay-swop",
+    "open-ott-play/ottplay-web-vitrine",
+    "open-ott-play/outpace-acestream"
+  ],
+  "updatedAt": "2026-11-28T05:36:53+00:00",
+  "windowDays": 14
 }

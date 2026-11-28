@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T04:41:32+00:00",
+  "generatedAt": "2026-11-28T05:37:17+00:00",
   "note": "uniques are per-day unique actors; summing days overcounts people",
   "owners": {
     "4alvit": {
       "clones": 27654,
       "first": "2026-11-13",
-      "last": "2026-11-26",
-      "repos": 38,
+      "last": "2026-11-28",
+      "repos": 39,
       "reposWithErrors": 0,
       "uniqueClonersPerDaySum": 5911,
       "uniqueVisitorsPerDaySum": 95,
@@ -33,14 +33,14 @@
       "views": 2038
     },
     "victron-venus": {
-      "clones": 57348,
+      "clones": 58839,
       "first": "2026-11-13",
       "last": "2026-11-26",
       "repos": 28,
-      "reposWithErrors": 1,
-      "uniqueClonersPerDaySum": 9269,
-      "uniqueVisitorsPerDaySum": 215,
-      "views": 315
+      "reposWithErrors": 0,
+      "uniqueClonersPerDaySum": 9667,
+      "uniqueVisitorsPerDaySum": 218,
+      "views": 318
     }
   },
   "topRepos": [
@@ -143,6 +143,16 @@
       "uniqueClonersPerDaySum": 403,
       "uniqueVisitorsPerDaySum": 9,
       "views": 11
+    },
+    {
+      "clones": 1491,
+      "days": 14,
+      "first": "2026-11-13",
+      "last": "2026-11-26",
+      "repo": "victron-venus/inverter-monitoring",
+      "uniqueClonersPerDaySum": 398,
+      "uniqueVisitorsPerDaySum": 3,
+      "views": 3
     },
     {
       "clones": 1461,
@@ -283,24 +293,14 @@
       "uniqueClonersPerDaySum": 353,
       "uniqueVisitorsPerDaySum": 11,
       "views": 17
-    },
-    {
-      "clones": 6975,
-      "days": 14,
-      "first": "2026-11-13",
-      "last": "2026-11-26",
-      "repo": "ha-homelab/home-studio",
-      "uniqueClonersPerDaySum": 351,
-      "uniqueVisitorsPerDaySum": 27,
-      "views": 52
     }
   ],
   "totals": {
-    "clones": 149398,
-    "repos": 110,
-    "uniqueClonersPerDaySum": 27403,
-    "uniqueVisitorsPerDaySum": 1231,
-    "views": 2939
+    "clones": 150889,
+    "repos": 111,
+    "uniqueClonersPerDaySum": 27801,
+    "uniqueVisitorsPerDaySum": 1234,
+    "views": 2942
   },
   "windowDays": 14
 }
