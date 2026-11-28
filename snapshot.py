@@ -196,11 +196,15 @@ def entry_for(archive: dict, repo: str) -> dict:
     return entry
 
 
-def upsert_window(archive: dict, repo: str, kind: str, payload: dict) -> tuple[int, int]:
-    """Merge one traffic response. Returns (new_days, corrected_days)."""
+def upsert_window(archive: dict, repo: str, kind: str, payload: dict) -> tuple[int, int, bool]:
+    """Merge one traffic response. Returns (new_days, corrected_days, changed).
+
+    The beacon of truth is the day rows: a re-run that observes identical counts
+    must not rewrite the file, or every scheduled run produces an empty commit.
+    """
     rows = payload.get(kind) if isinstance(payload, dict) else None
     if not isinstance(rows, list):
-        return (0, 0)
+        return (0, 0, False)
     entry = entry_for(archive, repo)
     days: dict = entry[kind]
     added = corrected = 0
@@ -225,10 +229,14 @@ def upsert_window(archive: dict, repo: str, kind: str, payload: dict) -> tuple[i
         if merged != prev:
             corrected += 1
         days[stamp] = merged
-    entry["meta"]["lastSyncedAt"] = utcnow()
+    changed = bool(added or corrected)
+    # Only record a sync time when the archive actually moved, so an idle run
+    # leaves the tree byte-identical and the workflow commits nothing.
+    if changed or not entry["meta"].get("lastSyncedAt"):
+        entry["meta"]["lastSyncedAt"] = utcnow()
     entry["meta"].pop("error", None)
     entry["meta"].pop("errorStatus", None)
-    return (added, corrected)
+    return (added, corrected, changed)
 
 
 def snapshot(owners: list[str], data_dir: Path, auth) -> int:
@@ -248,6 +256,7 @@ def snapshot(owners: list[str], data_dir: Path, auth) -> int:
         known = set(archive["repos"])
         added = corrected = 0
         denied = 0
+        meta_changed = False
         for index, full in enumerate(repos, 1):
             for kind in ("views", "clones"):
                 try:
@@ -256,18 +265,28 @@ def snapshot(owners: list[str], data_dir: Path, auth) -> int:
                     if exc.status in (403, 404):
                         denied += 1
                         meta = entry_for(archive, full)["meta"]
-                        meta["error"] = f"{kind}: HTTP {exc.status}"
+                        new_error = f"{kind}: HTTP {exc.status}"
+                        if meta.get("error") != new_error or meta.get("errorStatus") != exc.status:
+                            meta_changed = True
+                        meta["error"] = new_error
                         meta["errorStatus"] = exc.status
                         continue
                     raise
-                a, c = upsert_window(archive, full, kind, payload)
+                a, c, moved = upsert_window(archive, full, kind, payload)
                 added += a
                 corrected += c
+                meta_changed = meta_changed or moved
             if index % 25 == 0:
                 print(f"  … {index}/{len(repos)}")
-        archive["updatedAt"] = utcnow()
         archive["windowDays"] = WINDOW_DAYS
-        archive["reposKnown"] = sorted(set(archive["repos"]) | known | set(repos))
+        next_known = sorted(set(archive["repos"]) | known | set(repos))
+        if archive.get("reposKnown") != next_known:
+            archive["reposKnown"] = next_known
+            meta_changed = True
+        # An idle run must leave the file byte-identical: no timestamp drift, no
+        # empty commit from the daily schedule.
+        if meta_changed or not archive.get("updatedAt"):
+            archive["updatedAt"] = utcnow()
         path.write_text(json.dumps(archive, indent=2, sort_keys=True) + "\n")
         note = f"  +{added} new day-rows, {corrected} corrected"
         if denied:
@@ -348,7 +367,19 @@ def build_summary(data_dir: Path, days: int = WINDOW_DAYS) -> dict:
         "owners": owners,
         "topRepos": rows[:25],
     }
-    (data_dir / "summary.json").write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n")
+    path = data_dir / "summary.json"
+    # Preserve the previous timestamp when only generatedAt would differ, so an
+    # idle run does not dirty the tree and produce an empty commit.
+    try:
+        previous = json.loads(path.read_text())
+    except (OSError, json.JSONDecodeError):
+        previous = None
+    if isinstance(previous, dict):
+        comparable_new = {k: v for k, v in summary.items() if k != "generatedAt"}
+        comparable_old = {k: v for k, v in previous.items() if k != "generatedAt"}
+        if comparable_new == comparable_old and previous.get("generatedAt"):
+            summary["generatedAt"] = previous["generatedAt"]
+    path.write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n")
     return summary
 
 
