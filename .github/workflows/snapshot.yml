@@ -63,15 +63,8 @@ jobs:
           echo "::error::Could not push the archive after 3 attempts."
           exit 1
 
-      - name: Build the dashboard artifact
+      - name: Build the dashboard
         run: python3 report.py
-
-      - name: Upload the dashboard
-        uses: actions/upload-artifact@v4
-        with:
-          name: traffic-dashboard
-          path: report.html
-          retention-days: 30
 
       - name: Job summary
         if: always()
@@ -81,4 +74,8 @@ jobs:
             echo '```'
             python3 snapshot.py --summary | tail -n 6 || echo "summary unavailable"
             echo '```'
+            if [ -f report.html ]; then
+              echo "Local dashboard: run \`python3 report.py && open report.html\`."
+              echo "Artifact upload is skipped: the account is out of artifact storage quota."
+            fi
           } >> "$GITHUB_STEP_SUMMARY"

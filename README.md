@@ -145,9 +145,13 @@ JSON list of `{"host", "views", "visitors"}` objects; without it the page lists
 the four Cloudflare sites and links to the dashboard instead. Loopback hosts are
 filtered out — those hits are local verification, not an audience.
 
-The daily workflow also builds the page and uploads it as the
-`traffic-dashboard` artifact (30-day retention), so a fresh version is available
-even without a local checkout.
+The daily workflow also builds the page into the job summary, so a fresh status
+is visible in the Actions run without a local checkout. It does not upload it as
+an artifact: this account is at its artifact storage quota.
+
+If you want a shareable URL instead of a local file, publish `report.html` to
+here.now — but note the data includes private repositories, so it must not be
+public without a password.
 
 ## Known limitations
 
