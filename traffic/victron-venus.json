@@ -1,0 +1,3280 @@
+{
+  "owner": "victron-venus",
+  "repos": {
+    "victron-venus/.github": {
+      "clones": {
+        "2026-11-13": {
+          "count": 91,
+          "uniques": 20
+        },
+        "2026-11-14": {
+          "count": 116,
+          "uniques": 22
+        },
+        "2026-11-15": {
+          "count": 105,
+          "uniques": 24
+        },
+        "2026-11-16": {
+          "count": 56,
+          "uniques": 17
+        },
+        "2026-11-17": {
+          "count": 88,
+          "uniques": 25
+        },
+        "2026-11-18": {
+          "count": 52,
+          "uniques": 13
+        },
+        "2026-11-19": {
+          "count": 52,
+          "uniques": 14
+        },
+        "2026-11-20": {
+          "count": 74,
+          "uniques": 21
+        },
+        "2026-11-21": {
+          "count": 42,
+          "uniques": 9
+        },
+        "2026-11-22": {
+          "count": 83,
+          "uniques": 29
+        },
+        "2026-11-23": {
+          "count": 48,
+          "uniques": 12
+        },
+        "2026-11-24": {
+          "count": 62,
+          "uniques": 20
+        },
+        "2026-11-25": {
+          "count": 69,
+          "uniques": 24
+        },
+        "2026-11-26": {
+          "count": 55,
+          "uniques": 16
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:04+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 2,
+          "uniques": 2
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/SetupHelper": {
+      "clones": {
+        "2026-11-13": {
+          "count": 73,
+          "uniques": 22
+        },
+        "2026-11-14": {
+          "count": 82,
+          "uniques": 26
+        },
+        "2026-11-15": {
+          "count": 90,
+          "uniques": 27
+        },
+        "2026-11-16": {
+          "count": 46,
+          "uniques": 16
+        },
+        "2026-11-17": {
+          "count": 56,
+          "uniques": 22
+        },
+        "2026-11-18": {
+          "count": 38,
+          "uniques": 14
+        },
+        "2026-11-19": {
+          "count": 36,
+          "uniques": 12
+        },
+        "2026-11-20": {
+          "count": 38,
+          "uniques": 12
+        },
+        "2026-11-21": {
+          "count": 55,
+          "uniques": 23
+        },
+        "2026-11-22": {
+          "count": 44,
+          "uniques": 18
+        },
+        "2026-11-23": {
+          "count": 27,
+          "uniques": 7
+        },
+        "2026-11-24": {
+          "count": 46,
+          "uniques": 13
+        },
+        "2026-11-25": {
+          "count": 22,
+          "uniques": 12
+        },
+        "2026-11-26": {
+          "count": 34,
+          "uniques": 11
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:05+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 3,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/dbus-emporia-vue": {
+      "clones": {
+        "2026-11-13": {
+          "count": 67,
+          "uniques": 17
+        },
+        "2026-11-14": {
+          "count": 168,
+          "uniques": 22
+        },
+        "2026-11-15": {
+          "count": 148,
+          "uniques": 33
+        },
+        "2026-11-16": {
+          "count": 81,
+          "uniques": 20
+        },
+        "2026-11-17": {
+          "count": 100,
+          "uniques": 23
+        },
+        "2026-11-18": {
+          "count": 144,
+          "uniques": 34
+        },
+        "2026-11-19": {
+          "count": 112,
+          "uniques": 33
+        },
+        "2026-11-20": {
+          "count": 78,
+          "uniques": 16
+        },
+        "2026-11-21": {
+          "count": 88,
+          "uniques": 25
+        },
+        "2026-11-22": {
+          "count": 75,
+          "uniques": 19
+        },
+        "2026-11-23": {
+          "count": 85,
+          "uniques": 25
+        },
+        "2026-11-24": {
+          "count": 110,
+          "uniques": 22
+        },
+        "2026-11-25": {
+          "count": 122,
+          "uniques": 34
+        },
+        "2026-11-26": {
+          "count": 131,
+          "uniques": 17
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:06+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 3,
+          "uniques": 3
+        }
+      }
+    },
+    "victron-venus/dbus-esphome-grid-sensor": {
+      "clones": {
+        "2026-11-13": {
+          "count": 66,
+          "uniques": 18
+        },
+        "2026-11-14": {
+          "count": 165,
+          "uniques": 27
+        },
+        "2026-11-15": {
+          "count": 132,
+          "uniques": 32
+        },
+        "2026-11-16": {
+          "count": 81,
+          "uniques": 23
+        },
+        "2026-11-17": {
+          "count": 100,
+          "uniques": 27
+        },
+        "2026-11-18": {
+          "count": 116,
+          "uniques": 21
+        },
+        "2026-11-19": {
+          "count": 115,
+          "uniques": 33
+        },
+        "2026-11-20": {
+          "count": 77,
+          "uniques": 21
+        },
+        "2026-11-21": {
+          "count": 68,
+          "uniques": 18
+        },
+        "2026-11-22": {
+          "count": 93,
+          "uniques": 24
+        },
+        "2026-11-23": {
+          "count": 100,
+          "uniques": 30
+        },
+        "2026-11-24": {
+          "count": 199,
+          "uniques": 50
+        },
+        "2026-11-25": {
+          "count": 113,
+          "uniques": 39
+        },
+        "2026-11-26": {
+          "count": 110,
+          "uniques": 27
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:07+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 7,
+          "uniques": 7
+        }
+      }
+    },
+    "victron-venus/dbus-ev": {
+      "clones": {
+        "2026-11-13": {
+          "count": 98,
+          "uniques": 17
+        },
+        "2026-11-14": {
+          "count": 268,
+          "uniques": 35
+        },
+        "2026-11-15": {
+          "count": 241,
+          "uniques": 42
+        },
+        "2026-11-16": {
+          "count": 101,
+          "uniques": 30
+        },
+        "2026-11-17": {
+          "count": 74,
+          "uniques": 23
+        },
+        "2026-11-18": {
+          "count": 229,
+          "uniques": 23
+        },
+        "2026-11-19": {
+          "count": 120,
+          "uniques": 42
+        },
+        "2026-11-20": {
+          "count": 54,
+          "uniques": 11
+        },
+        "2026-11-21": {
+          "count": 107,
+          "uniques": 28
+        },
+        "2026-11-22": {
+          "count": 58,
+          "uniques": 17
+        },
+        "2026-11-23": {
+          "count": 53,
+          "uniques": 15
+        },
+        "2026-11-24": {
+          "count": 181,
+          "uniques": 32
+        },
+        "2026-11-25": {
+          "count": 101,
+          "uniques": 45
+        },
+        "2026-11-26": {
+          "count": 91,
+          "uniques": 17
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:07+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 22,
+          "uniques": 2
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 11,
+          "uniques": 2
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 2,
+          "uniques": 1
+        }
+      }
+    },
+    "victron-venus/dbus-event-log": {
+      "clones": {
+        "2026-11-13": {
+          "count": 100,
+          "uniques": 17
+        },
+        "2026-11-14": {
+          "count": 229,
+          "uniques": 23
+        },
+        "2026-11-15": {
+          "count": 167,
+          "uniques": 23
+        },
+        "2026-11-16": {
+          "count": 96,
+          "uniques": 17
+        },
+        "2026-11-17": {
+          "count": 153,
+          "uniques": 24
+        },
+        "2026-11-18": {
+          "count": 160,
+          "uniques": 29
+        },
+        "2026-11-19": {
+          "count": 107,
+          "uniques": 20
+        },
+        "2026-11-20": {
+          "count": 84,
+          "uniques": 7
+        },
+        "2026-11-21": {
+          "count": 120,
+          "uniques": 25
+        },
+        "2026-11-22": {
+          "count": 116,
+          "uniques": 24
+        },
+        "2026-11-23": {
+          "count": 113,
+          "uniques": 12
+        },
+        "2026-11-24": {
+          "count": 194,
+          "uniques": 32
+        },
+        "2026-11-25": {
+          "count": 142,
+          "uniques": 29
+        },
+        "2026-11-26": {
+          "count": 155,
+          "uniques": 23
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:08+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 4,
+          "uniques": 4
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/dbus-mqtt-battery": {
+      "clones": {
+        "2026-11-13": {
+          "count": 66,
+          "uniques": 22
+        },
+        "2026-11-14": {
+          "count": 88,
+          "uniques": 16
+        },
+        "2026-11-15": {
+          "count": 127,
+          "uniques": 28
+        },
+        "2026-11-16": {
+          "count": 70,
+          "uniques": 21
+        },
+        "2026-11-17": {
+          "count": 157,
+          "uniques": 48
+        },
+        "2026-11-18": {
+          "count": 189,
+          "uniques": 34
+        },
+        "2026-11-19": {
+          "count": 115,
+          "uniques": 42
+        },
+        "2026-11-20": {
+          "count": 48,
+          "uniques": 9
+        },
+        "2026-11-21": {
+          "count": 74,
+          "uniques": 23
+        },
+        "2026-11-22": {
+          "count": 78,
+          "uniques": 23
+        },
+        "2026-11-23": {
+          "count": 89,
+          "uniques": 29
+        },
+        "2026-11-24": {
+          "count": 149,
+          "uniques": 32
+        },
+        "2026-11-25": {
+          "count": 102,
+          "uniques": 38
+        },
+        "2026-11-26": {
+          "count": 109,
+          "uniques": 33
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:09+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 3,
+          "uniques": 3
+        },
+        "2026-11-14": {
+          "count": 2,
+          "uniques": 2
+        },
+        "2026-11-15": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-21": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 2,
+          "uniques": 2
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 3,
+          "uniques": 3
+        }
+      }
+    },
+    "victron-venus/dbus-pump": {
+      "clones": {
+        "2026-11-13": {
+          "count": 75,
+          "uniques": 18
+        },
+        "2026-11-14": {
+          "count": 130,
+          "uniques": 27
+        },
+        "2026-11-15": {
+          "count": 141,
+          "uniques": 29
+        },
+        "2026-11-16": {
+          "count": 84,
+          "uniques": 20
+        },
+        "2026-11-17": {
+          "count": 81,
+          "uniques": 18
+        },
+        "2026-11-18": {
+          "count": 104,
+          "uniques": 18
+        },
+        "2026-11-19": {
+          "count": 81,
+          "uniques": 23
+        },
+        "2026-11-20": {
+          "count": 44,
+          "uniques": 10
+        },
+        "2026-11-21": {
+          "count": 107,
+          "uniques": 21
+        },
+        "2026-11-22": {
+          "count": 89,
+          "uniques": 20
+        },
+        "2026-11-23": {
+          "count": 58,
+          "uniques": 20
+        },
+        "2026-11-24": {
+          "count": 191,
+          "uniques": 40
+        },
+        "2026-11-25": {
+          "count": 45,
+          "uniques": 20
+        },
+        "2026-11-26": {
+          "count": 123,
+          "uniques": 17
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:10+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/dbus-tasmota-pv": {
+      "clones": {
+        "2026-11-13": {
+          "count": 57,
+          "uniques": 17
+        },
+        "2026-11-14": {
+          "count": 144,
+          "uniques": 38
+        },
+        "2026-11-15": {
+          "count": 164,
+          "uniques": 43
+        },
+        "2026-11-16": {
+          "count": 73,
+          "uniques": 19
+        },
+        "2026-11-17": {
+          "count": 119,
+          "uniques": 27
+        },
+        "2026-11-18": {
+          "count": 102,
+          "uniques": 22
+        },
+        "2026-11-19": {
+          "count": 72,
+          "uniques": 20
+        },
+        "2026-11-20": {
+          "count": 89,
+          "uniques": 25
+        },
+        "2026-11-21": {
+          "count": 61,
+          "uniques": 16
+        },
+        "2026-11-22": {
+          "count": 70,
+          "uniques": 20
+        },
+        "2026-11-23": {
+          "count": 65,
+          "uniques": 15
+        },
+        "2026-11-24": {
+          "count": 146,
+          "uniques": 35
+        },
+        "2026-11-25": {
+          "count": 139,
+          "uniques": 33
+        },
+        "2026-11-26": {
+          "count": 102,
+          "uniques": 30
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:11+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/dbus-virtual-battery": {
+      "clones": {
+        "2026-11-13": {
+          "count": 58,
+          "uniques": 15
+        },
+        "2026-11-14": {
+          "count": 101,
+          "uniques": 23
+        },
+        "2026-11-15": {
+          "count": 134,
+          "uniques": 33
+        },
+        "2026-11-16": {
+          "count": 81,
+          "uniques": 21
+        },
+        "2026-11-17": {
+          "count": 108,
+          "uniques": 27
+        },
+        "2026-11-18": {
+          "count": 142,
+          "uniques": 35
+        },
+        "2026-11-19": {
+          "count": 83,
+          "uniques": 25
+        },
+        "2026-11-20": {
+          "count": 46,
+          "uniques": 11
+        },
+        "2026-11-21": {
+          "count": 110,
+          "uniques": 33
+        },
+        "2026-11-22": {
+          "count": 90,
+          "uniques": 28
+        },
+        "2026-11-23": {
+          "count": 79,
+          "uniques": 22
+        },
+        "2026-11-24": {
+          "count": 191,
+          "uniques": 45
+        },
+        "2026-11-25": {
+          "count": 55,
+          "uniques": 23
+        },
+        "2026-11-26": {
+          "count": 87,
+          "uniques": 21
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:11+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 1,
+          "uniques": 1
+        }
+      }
+    },
+    "victron-venus/docs-portal": {
+      "clones": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 59,
+          "uniques": 26
+        },
+        "2026-11-18": {
+          "count": 24,
+          "uniques": 12
+        },
+        "2026-11-19": {
+          "count": 14,
+          "uniques": 9
+        },
+        "2026-11-20": {
+          "count": 3,
+          "uniques": 2
+        },
+        "2026-11-21": {
+          "count": 4,
+          "uniques": 3
+        },
+        "2026-11-22": {
+          "count": 5,
+          "uniques": 3
+        },
+        "2026-11-23": {
+          "count": 3,
+          "uniques": 2
+        },
+        "2026-11-24": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 3,
+          "uniques": 2
+        },
+        "2026-11-26": {
+          "count": 2,
+          "uniques": 1
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:12+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/esphome-emporia-vue2-ethernet": {
+      "clones": {
+        "2026-11-13": {
+          "count": 36,
+          "uniques": 12
+        },
+        "2026-11-14": {
+          "count": 52,
+          "uniques": 17
+        },
+        "2026-11-15": {
+          "count": 67,
+          "uniques": 25
+        },
+        "2026-11-16": {
+          "count": 13,
+          "uniques": 4
+        },
+        "2026-11-17": {
+          "count": 33,
+          "uniques": 15
+        },
+        "2026-11-18": {
+          "count": 41,
+          "uniques": 15
+        },
+        "2026-11-19": {
+          "count": 32,
+          "uniques": 15
+        },
+        "2026-11-20": {
+          "count": 37,
+          "uniques": 20
+        },
+        "2026-11-21": {
+          "count": 18,
+          "uniques": 7
+        },
+        "2026-11-22": {
+          "count": 22,
+          "uniques": 9
+        },
+        "2026-11-23": {
+          "count": 41,
+          "uniques": 21
+        },
+        "2026-11-24": {
+          "count": 26,
+          "uniques": 9
+        },
+        "2026-11-25": {
+          "count": 18,
+          "uniques": 8
+        },
+        "2026-11-26": {
+          "count": 19,
+          "uniques": 8
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:13+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 1,
+          "uniques": 1
+        }
+      }
+    },
+    "victron-venus/esphome-jbd-bms-mqtt": {
+      "clones": {
+        "2026-11-13": {
+          "count": 47,
+          "uniques": 12
+        },
+        "2026-11-14": {
+          "count": 109,
+          "uniques": 26
+        },
+        "2026-11-15": {
+          "count": 126,
+          "uniques": 26
+        },
+        "2026-11-16": {
+          "count": 53,
+          "uniques": 10
+        },
+        "2026-11-17": {
+          "count": 98,
+          "uniques": 27
+        },
+        "2026-11-18": {
+          "count": 211,
+          "uniques": 36
+        },
+        "2026-11-19": {
+          "count": 159,
+          "uniques": 32
+        },
+        "2026-11-20": {
+          "count": 58,
+          "uniques": 19
+        },
+        "2026-11-21": {
+          "count": 76,
+          "uniques": 18
+        },
+        "2026-11-22": {
+          "count": 76,
+          "uniques": 14
+        },
+        "2026-11-23": {
+          "count": 85,
+          "uniques": 19
+        },
+        "2026-11-24": {
+          "count": 114,
+          "uniques": 32
+        },
+        "2026-11-25": {
+          "count": 33,
+          "uniques": 16
+        },
+        "2026-11-26": {
+          "count": 71,
+          "uniques": 22
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:13+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 3,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 2,
+          "uniques": 2
+        },
+        "2026-11-20": {
+          "count": 2,
+          "uniques": 2
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 2,
+          "uniques": 2
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 1,
+          "uniques": 1
+        }
+      }
+    },
+    "victron-venus/integration-tests": {
+      "clones": {
+        "2026-11-13": {
+          "count": 69,
+          "uniques": 14
+        },
+        "2026-11-14": {
+          "count": 226,
+          "uniques": 38
+        },
+        "2026-11-15": {
+          "count": 193,
+          "uniques": 46
+        },
+        "2026-11-16": {
+          "count": 81,
+          "uniques": 26
+        },
+        "2026-11-17": {
+          "count": 89,
+          "uniques": 20
+        },
+        "2026-11-18": {
+          "count": 154,
+          "uniques": 26
+        },
+        "2026-11-19": {
+          "count": 114,
+          "uniques": 28
+        },
+        "2026-11-20": {
+          "count": 129,
+          "uniques": 32
+        },
+        "2026-11-21": {
+          "count": 98,
+          "uniques": 13
+        },
+        "2026-11-22": {
+          "count": 54,
+          "uniques": 10
+        },
+        "2026-11-23": {
+          "count": 57,
+          "uniques": 18
+        },
+        "2026-11-24": {
+          "count": 217,
+          "uniques": 41
+        },
+        "2026-11-25": {
+          "count": 140,
+          "uniques": 49
+        },
+        "2026-11-26": {
+          "count": 104,
+          "uniques": 20
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:14+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/inverter-climate": {
+      "clones": {
+        "2026-11-13": {
+          "count": 92,
+          "uniques": 14
+        },
+        "2026-11-14": {
+          "count": 126,
+          "uniques": 30
+        },
+        "2026-11-15": {
+          "count": 117,
+          "uniques": 23
+        },
+        "2026-11-16": {
+          "count": 71,
+          "uniques": 16
+        },
+        "2026-11-17": {
+          "count": 140,
+          "uniques": 36
+        },
+        "2026-11-18": {
+          "count": 119,
+          "uniques": 22
+        },
+        "2026-11-19": {
+          "count": 73,
+          "uniques": 17
+        },
+        "2026-11-20": {
+          "count": 76,
+          "uniques": 18
+        },
+        "2026-11-21": {
+          "count": 79,
+          "uniques": 20
+        },
+        "2026-11-22": {
+          "count": 73,
+          "uniques": 18
+        },
+        "2026-11-23": {
+          "count": 70,
+          "uniques": 16
+        },
+        "2026-11-24": {
+          "count": 171,
+          "uniques": 36
+        },
+        "2026-11-25": {
+          "count": 124,
+          "uniques": 42
+        },
+        "2026-11-26": {
+          "count": 87,
+          "uniques": 15
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:15+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/inverter-control": {
+      "clones": {
+        "2026-11-13": {
+          "count": 82,
+          "uniques": 19
+        },
+        "2026-11-14": {
+          "count": 203,
+          "uniques": 25
+        },
+        "2026-11-15": {
+          "count": 171,
+          "uniques": 36
+        },
+        "2026-11-16": {
+          "count": 104,
+          "uniques": 29
+        },
+        "2026-11-17": {
+          "count": 179,
+          "uniques": 34
+        },
+        "2026-11-18": {
+          "count": 398,
+          "uniques": 46
+        },
+        "2026-11-19": {
+          "count": 99,
+          "uniques": 23
+        },
+        "2026-11-20": {
+          "count": 110,
+          "uniques": 27
+        },
+        "2026-11-21": {
+          "count": 70,
+          "uniques": 10
+        },
+        "2026-11-22": {
+          "count": 89,
+          "uniques": 20
+        },
+        "2026-11-23": {
+          "count": 113,
+          "uniques": 30
+        },
+        "2026-11-24": {
+          "count": 163,
+          "uniques": 35
+        },
+        "2026-11-25": {
+          "count": 118,
+          "uniques": 32
+        },
+        "2026-11-26": {
+          "count": 170,
+          "uniques": 30
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:16+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 7,
+          "uniques": 2
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 7,
+          "uniques": 7
+        },
+        "2026-11-26": {
+          "count": 1,
+          "uniques": 1
+        }
+      }
+    },
+    "victron-venus/inverter-dashboard": {
+      "clones": {
+        "2026-11-13": {
+          "count": 136,
+          "uniques": 17
+        },
+        "2026-11-14": {
+          "count": 298,
+          "uniques": 49
+        },
+        "2026-11-15": {
+          "count": 262,
+          "uniques": 27
+        },
+        "2026-11-16": {
+          "count": 169,
+          "uniques": 23
+        },
+        "2026-11-17": {
+          "count": 204,
+          "uniques": 34
+        },
+        "2026-11-18": {
+          "count": 608,
+          "uniques": 41
+        },
+        "2026-11-19": {
+          "count": 798,
+          "uniques": 56
+        },
+        "2026-11-20": {
+          "count": 140,
+          "uniques": 34
+        },
+        "2026-11-21": {
+          "count": 879,
+          "uniques": 99
+        },
+        "2026-11-22": {
+          "count": 568,
+          "uniques": 49
+        },
+        "2026-11-23": {
+          "count": 180,
+          "uniques": 52
+        },
+        "2026-11-24": {
+          "count": 254,
+          "uniques": 46
+        },
+        "2026-11-25": {
+          "count": 112,
+          "uniques": 29
+        },
+        "2026-11-26": {
+          "count": 278,
+          "uniques": 27
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:16+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 2,
+          "uniques": 2
+        },
+        "2026-11-21": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/inverter-dashboard-go": {
+      "clones": {
+        "2026-11-13": {
+          "count": 78,
+          "uniques": 9
+        },
+        "2026-11-14": {
+          "count": 387,
+          "uniques": 42
+        },
+        "2026-11-15": {
+          "count": 299,
+          "uniques": 31
+        },
+        "2026-11-16": {
+          "count": 174,
+          "uniques": 25
+        },
+        "2026-11-17": {
+          "count": 332,
+          "uniques": 51
+        },
+        "2026-11-18": {
+          "count": 810,
+          "uniques": 45
+        },
+        "2026-11-19": {
+          "count": 637,
+          "uniques": 60
+        },
+        "2026-11-20": {
+          "count": 136,
+          "uniques": 39
+        },
+        "2026-11-21": {
+          "count": 202,
+          "uniques": 34
+        },
+        "2026-11-22": {
+          "count": 122,
+          "uniques": 23
+        },
+        "2026-11-23": {
+          "count": 89,
+          "uniques": 15
+        },
+        "2026-11-24": {
+          "count": 168,
+          "uniques": 25
+        },
+        "2026-11-25": {
+          "count": 99,
+          "uniques": 23
+        },
+        "2026-11-26": {
+          "count": 394,
+          "uniques": 21
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:17+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/inverter-dashboard-vue": {
+      "clones": {
+        "2026-11-13": {
+          "count": 118,
+          "uniques": 15
+        },
+        "2026-11-14": {
+          "count": 266,
+          "uniques": 32
+        },
+        "2026-11-15": {
+          "count": 202,
+          "uniques": 28
+        },
+        "2026-11-16": {
+          "count": 141,
+          "uniques": 22
+        },
+        "2026-11-17": {
+          "count": 143,
+          "uniques": 14
+        },
+        "2026-11-18": {
+          "count": 163,
+          "uniques": 17
+        },
+        "2026-11-19": {
+          "count": 131,
+          "uniques": 27
+        },
+        "2026-11-20": {
+          "count": 139,
+          "uniques": 12
+        },
+        "2026-11-21": {
+          "count": 132,
+          "uniques": 10
+        },
+        "2026-11-22": {
+          "count": 127,
+          "uniques": 11
+        },
+        "2026-11-23": {
+          "count": 125,
+          "uniques": 23
+        },
+        "2026-11-24": {
+          "count": 268,
+          "uniques": 23
+        },
+        "2026-11-25": {
+          "count": 123,
+          "uniques": 37
+        },
+        "2026-11-26": {
+          "count": 261,
+          "uniques": 28
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:17+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/inverter-desktop": {
+      "clones": {
+        "2026-11-13": {
+          "count": 197,
+          "uniques": 17
+        },
+        "2026-11-14": {
+          "count": 961,
+          "uniques": 46
+        },
+        "2026-11-15": {
+          "count": 384,
+          "uniques": 47
+        },
+        "2026-11-16": {
+          "count": 207,
+          "uniques": 24
+        },
+        "2026-11-17": {
+          "count": 305,
+          "uniques": 40
+        },
+        "2026-11-18": {
+          "count": 611,
+          "uniques": 40
+        },
+        "2026-11-19": {
+          "count": 306,
+          "uniques": 44
+        },
+        "2026-11-20": {
+          "count": 314,
+          "uniques": 36
+        },
+        "2026-11-21": {
+          "count": 276,
+          "uniques": 31
+        },
+        "2026-11-22": {
+          "count": 209,
+          "uniques": 24
+        },
+        "2026-11-23": {
+          "count": 203,
+          "uniques": 26
+        },
+        "2026-11-24": {
+          "count": 395,
+          "uniques": 38
+        },
+        "2026-11-25": {
+          "count": 268,
+          "uniques": 48
+        },
+        "2026-11-26": {
+          "count": 311,
+          "uniques": 34
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:18+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 2,
+          "uniques": 2
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 7,
+          "uniques": 5
+        },
+        "2026-11-19": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 11,
+          "uniques": 1
+        },
+        "2026-11-22": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/inverter-gateway": {
+      "clones": {
+        "2026-11-13": {
+          "count": 91,
+          "uniques": 18
+        },
+        "2026-11-14": {
+          "count": 198,
+          "uniques": 40
+        },
+        "2026-11-15": {
+          "count": 126,
+          "uniques": 27
+        },
+        "2026-11-16": {
+          "count": 87,
+          "uniques": 24
+        },
+        "2026-11-17": {
+          "count": 88,
+          "uniques": 20
+        },
+        "2026-11-18": {
+          "count": 87,
+          "uniques": 18
+        },
+        "2026-11-19": {
+          "count": 71,
+          "uniques": 15
+        },
+        "2026-11-20": {
+          "count": 73,
+          "uniques": 13
+        },
+        "2026-11-21": {
+          "count": 90,
+          "uniques": 23
+        },
+        "2026-11-22": {
+          "count": 106,
+          "uniques": 22
+        },
+        "2026-11-23": {
+          "count": 105,
+          "uniques": 28
+        },
+        "2026-11-24": {
+          "count": 188,
+          "uniques": 32
+        },
+        "2026-11-25": {
+          "count": 115,
+          "uniques": 45
+        },
+        "2026-11-26": {
+          "count": 85,
+          "uniques": 18
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:19+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/inverter-monitoring": {
+      "clones": {},
+      "meta": {
+        "error": "Get \"https://api.github.com/repos/victron-venus/inverter-monitoring/traffic/clones\": net/http: TLS handshake timeout"
+      },
+      "views": {}
+    },
+    "victron-venus/inverter-web-vitrine": {
+      "clones": {
+        "2026-11-13": {
+          "count": 123,
+          "uniques": 15
+        },
+        "2026-11-14": {
+          "count": 135,
+          "uniques": 15
+        },
+        "2026-11-15": {
+          "count": 162,
+          "uniques": 27
+        },
+        "2026-11-16": {
+          "count": 92,
+          "uniques": 10
+        },
+        "2026-11-17": {
+          "count": 103,
+          "uniques": 16
+        },
+        "2026-11-18": {
+          "count": 124,
+          "uniques": 10
+        },
+        "2026-11-19": {
+          "count": 108,
+          "uniques": 17
+        },
+        "2026-11-20": {
+          "count": 96,
+          "uniques": 13
+        },
+        "2026-11-21": {
+          "count": 107,
+          "uniques": 19
+        },
+        "2026-11-22": {
+          "count": 99,
+          "uniques": 14
+        },
+        "2026-11-23": {
+          "count": 92,
+          "uniques": 10
+        },
+        "2026-11-24": {
+          "count": 96,
+          "uniques": 12
+        },
+        "2026-11-25": {
+          "count": 90,
+          "uniques": 12
+        },
+        "2026-11-26": {
+          "count": 98,
+          "uniques": 13
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:40+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/terraform-cloudflare-inverter-gateway": {
+      "clones": {
+        "2026-11-13": {
+          "count": 101,
+          "uniques": 12
+        },
+        "2026-11-14": {
+          "count": 263,
+          "uniques": 17
+        },
+        "2026-11-15": {
+          "count": 178,
+          "uniques": 26
+        },
+        "2026-11-16": {
+          "count": 65,
+          "uniques": 12
+        },
+        "2026-11-17": {
+          "count": 132,
+          "uniques": 17
+        },
+        "2026-11-18": {
+          "count": 161,
+          "uniques": 19
+        },
+        "2026-11-19": {
+          "count": 77,
+          "uniques": 15
+        },
+        "2026-11-20": {
+          "count": 45,
+          "uniques": 8
+        },
+        "2026-11-21": {
+          "count": 99,
+          "uniques": 11
+        },
+        "2026-11-22": {
+          "count": 53,
+          "uniques": 10
+        },
+        "2026-11-23": {
+          "count": 49,
+          "uniques": 12
+        },
+        "2026-11-24": {
+          "count": 92,
+          "uniques": 8
+        },
+        "2026-11-25": {
+          "count": 60,
+          "uniques": 16
+        },
+        "2026-11-26": {
+          "count": 50,
+          "uniques": 9
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:40+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "victron-venus/venus-os-ci-toolkit": {
+      "clones": {
+        "2026-11-13": {
+          "count": 594,
+          "uniques": 38
+        },
+        "2026-11-14": {
+          "count": 1586,
+          "uniques": 85
+        },
+        "2026-11-15": {
+          "count": 527,
+          "uniques": 39
+        },
+        "2026-11-16": {
+          "count": 229,
+          "uniques": 32
+        },
+        "2026-11-17": {
+          "count": 982,
+          "uniques": 43
+        },
+        "2026-11-18": {
+          "count": 2478,
+          "uniques": 102
+        },
+        "2026-11-19": {
+          "count": 1905,
+          "uniques": 113
+        },
+        "2026-11-20": {
+          "count": 506,
+          "uniques": 85
+        },
+        "2026-11-21": {
+          "count": 474,
+          "uniques": 32
+        },
+        "2026-11-22": {
+          "count": 661,
+          "uniques": 51
+        },
+        "2026-11-23": {
+          "count": 417,
+          "uniques": 38
+        },
+        "2026-11-24": {
+          "count": 642,
+          "uniques": 43
+        },
+        "2026-11-25": {
+          "count": 374,
+          "uniques": 41
+        },
+        "2026-11-26": {
+          "count": 433,
+          "uniques": 19
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:41+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 17,
+          "uniques": 11
+        },
+        "2026-11-14": {
+          "count": 13,
+          "uniques": 10
+        },
+        "2026-11-15": {
+          "count": 16,
+          "uniques": 12
+        },
+        "2026-11-16": {
+          "count": 6,
+          "uniques": 5
+        },
+        "2026-11-17": {
+          "count": 8,
+          "uniques": 6
+        },
+        "2026-11-18": {
+          "count": 6,
+          "uniques": 5
+        },
+        "2026-11-19": {
+          "count": 5,
+          "uniques": 4
+        },
+        "2026-11-20": {
+          "count": 3,
+          "uniques": 3
+        },
+        "2026-11-21": {
+          "count": 9,
+          "uniques": 7
+        },
+        "2026-11-22": {
+          "count": 16,
+          "uniques": 12
+        },
+        "2026-11-23": {
+          "count": 4,
+          "uniques": 4
+        },
+        "2026-11-24": {
+          "count": 9,
+          "uniques": 8
+        },
+        "2026-11-25": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 7,
+          "uniques": 5
+        }
+      }
+    },
+    "victron-venus/venus-os-integration-patterns": {
+      "clones": {
+        "2026-11-13": {
+          "count": 70,
+          "uniques": 21
+        },
+        "2026-11-14": {
+          "count": 150,
+          "uniques": 23
+        },
+        "2026-11-15": {
+          "count": 146,
+          "uniques": 37
+        },
+        "2026-11-16": {
+          "count": 63,
+          "uniques": 17
+        },
+        "2026-11-17": {
+          "count": 105,
+          "uniques": 31
+        },
+        "2026-11-18": {
+          "count": 115,
+          "uniques": 26
+        },
+        "2026-11-19": {
+          "count": 90,
+          "uniques": 28
+        },
+        "2026-11-20": {
+          "count": 47,
+          "uniques": 14
+        },
+        "2026-11-21": {
+          "count": 100,
+          "uniques": 27
+        },
+        "2026-11-22": {
+          "count": 53,
+          "uniques": 19
+        },
+        "2026-11-23": {
+          "count": 39,
+          "uniques": 12
+        },
+        "2026-11-24": {
+          "count": 110,
+          "uniques": 14
+        },
+        "2026-11-25": {
+          "count": 81,
+          "uniques": 26
+        },
+        "2026-11-26": {
+          "count": 53,
+          "uniques": 14
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:42+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 1,
+          "uniques": 1
+        }
+      }
+    },
+    "victron-venus/venus-os-observability": {
+      "clones": {
+        "2026-11-13": {
+          "count": 74,
+          "uniques": 19
+        },
+        "2026-11-14": {
+          "count": 194,
+          "uniques": 27
+        },
+        "2026-11-15": {
+          "count": 145,
+          "uniques": 30
+        },
+        "2026-11-16": {
+          "count": 102,
+          "uniques": 27
+        },
+        "2026-11-17": {
+          "count": 83,
+          "uniques": 21
+        },
+        "2026-11-18": {
+          "count": 181,
+          "uniques": 27
+        },
+        "2026-11-19": {
+          "count": 113,
+          "uniques": 32
+        },
+        "2026-11-20": {
+          "count": 86,
+          "uniques": 24
+        },
+        "2026-11-21": {
+          "count": 111,
+          "uniques": 33
+        },
+        "2026-11-22": {
+          "count": 122,
+          "uniques": 35
+        },
+        "2026-11-23": {
+          "count": 92,
+          "uniques": 23
+        },
+        "2026-11-24": {
+          "count": 173,
+          "uniques": 37
+        },
+        "2026-11-25": {
+          "count": 129,
+          "uniques": 44
+        },
+        "2026-11-26": {
+          "count": 108,
+          "uniques": 24
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:43+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 4,
+          "uniques": 2
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 6,
+          "uniques": 6
+        },
+        "2026-11-26": {
+          "count": 1,
+          "uniques": 1
+        }
+      }
+    },
+    "victron-venus/victron-venus.github.io": {
+      "clones": {
+        "2026-11-13": {
+          "count": 56,
+          "uniques": 19
+        },
+        "2026-11-14": {
+          "count": 99,
+          "uniques": 13
+        },
+        "2026-11-15": {
+          "count": 108,
+          "uniques": 29
+        },
+        "2026-11-16": {
+          "count": 62,
+          "uniques": 17
+        },
+        "2026-11-17": {
+          "count": 73,
+          "uniques": 20
+        },
+        "2026-11-18": {
+          "count": 70,
+          "uniques": 16
+        },
+        "2026-11-19": {
+          "count": 46,
+          "uniques": 11
+        },
+        "2026-11-20": {
+          "count": 53,
+          "uniques": 16
+        },
+        "2026-11-21": {
+          "count": 58,
+          "uniques": 19
+        },
+        "2026-11-22": {
+          "count": 49,
+          "uniques": 13
+        },
+        "2026-11-23": {
+          "count": 64,
+          "uniques": 20
+        },
+        "2026-11-24": {
+          "count": 80,
+          "uniques": 27
+        },
+        "2026-11-25": {
+          "count": 55,
+          "uniques": 17
+        },
+        "2026-11-26": {
+          "count": 53,
+          "uniques": 12
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:57:43+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    }
+  },
+  "updatedAt": "2026-11-28T03:57:43+00:00"
+}

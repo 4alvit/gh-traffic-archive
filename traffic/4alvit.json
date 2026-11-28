@@ -1,0 +1,4604 @@
+{
+  "owner": "4alvit",
+  "repos": {
+    "4alvit/4alvit": {
+      "clones": {
+        "2026-11-13": {
+          "count": 76,
+          "uniques": 19
+        },
+        "2026-11-14": {
+          "count": 74,
+          "uniques": 16
+        },
+        "2026-11-15": {
+          "count": 123,
+          "uniques": 36
+        },
+        "2026-11-16": {
+          "count": 43,
+          "uniques": 10
+        },
+        "2026-11-17": {
+          "count": 81,
+          "uniques": 24
+        },
+        "2026-11-18": {
+          "count": 60,
+          "uniques": 11
+        },
+        "2026-11-19": {
+          "count": 74,
+          "uniques": 24
+        },
+        "2026-11-20": {
+          "count": 40,
+          "uniques": 11
+        },
+        "2026-11-21": {
+          "count": 43,
+          "uniques": 11
+        },
+        "2026-11-22": {
+          "count": 76,
+          "uniques": 26
+        },
+        "2026-11-23": {
+          "count": 58,
+          "uniques": 15
+        },
+        "2026-11-24": {
+          "count": 61,
+          "uniques": 16
+        },
+        "2026-11-25": {
+          "count": 30,
+          "uniques": 15
+        },
+        "2026-11-26": {
+          "count": 51,
+          "uniques": 14
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:17+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 2,
+          "uniques": 2
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 3,
+          "uniques": 3
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/alvit-meet": {
+      "clones": {
+        "2026-11-13": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-16": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 7,
+          "uniques": 2
+        },
+        "2026-11-19": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 3,
+          "uniques": 2
+        },
+        "2026-11-26": {
+          "count": 2,
+          "uniques": 1
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:17+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/amazon-echo-home-voice": {
+      "clones": {
+        "2026-11-13": {
+          "count": 119,
+          "uniques": 16
+        },
+        "2026-11-14": {
+          "count": 216,
+          "uniques": 17
+        },
+        "2026-11-15": {
+          "count": 230,
+          "uniques": 48
+        },
+        "2026-11-16": {
+          "count": 125,
+          "uniques": 32
+        },
+        "2026-11-17": {
+          "count": 146,
+          "uniques": 27
+        },
+        "2026-11-18": {
+          "count": 168,
+          "uniques": 25
+        },
+        "2026-11-19": {
+          "count": 96,
+          "uniques": 16
+        },
+        "2026-11-20": {
+          "count": 130,
+          "uniques": 29
+        },
+        "2026-11-21": {
+          "count": 120,
+          "uniques": 29
+        },
+        "2026-11-22": {
+          "count": 120,
+          "uniques": 27
+        },
+        "2026-11-23": {
+          "count": 109,
+          "uniques": 19
+        },
+        "2026-11-24": {
+          "count": 227,
+          "uniques": 28
+        },
+        "2026-11-25": {
+          "count": 128,
+          "uniques": 31
+        },
+        "2026-11-26": {
+          "count": 144,
+          "uniques": 28
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:18+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/artisan-bread": {
+      "clones": {
+        "2026-11-13": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-16": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 2,
+          "uniques": 1
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:19+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/cisco-home-telephony": {
+      "clones": {
+        "2026-11-13": {
+          "count": 55,
+          "uniques": 18
+        },
+        "2026-11-14": {
+          "count": 80,
+          "uniques": 16
+        },
+        "2026-11-15": {
+          "count": 57,
+          "uniques": 17
+        },
+        "2026-11-16": {
+          "count": 56,
+          "uniques": 22
+        },
+        "2026-11-17": {
+          "count": 25,
+          "uniques": 5
+        },
+        "2026-11-18": {
+          "count": 118,
+          "uniques": 22
+        },
+        "2026-11-19": {
+          "count": 95,
+          "uniques": 31
+        },
+        "2026-11-20": {
+          "count": 24,
+          "uniques": 7
+        },
+        "2026-11-21": {
+          "count": 53,
+          "uniques": 22
+        },
+        "2026-11-22": {
+          "count": 37,
+          "uniques": 14
+        },
+        "2026-11-23": {
+          "count": 21,
+          "uniques": 8
+        },
+        "2026-11-24": {
+          "count": 24,
+          "uniques": 7
+        },
+        "2026-11-25": {
+          "count": 10,
+          "uniques": 5
+        },
+        "2026-11-26": {
+          "count": 68,
+          "uniques": 10
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:19+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 7,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 6,
+          "uniques": 2
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/claude-harness": {
+      "clones": {
+        "2026-11-13": {
+          "count": 167,
+          "uniques": 2
+        },
+        "2026-11-14": {
+          "count": 141,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 22,
+          "uniques": 2
+        },
+        "2026-11-16": {
+          "count": 73,
+          "uniques": 3
+        },
+        "2026-11-17": {
+          "count": 50,
+          "uniques": 2
+        },
+        "2026-11-18": {
+          "count": 47,
+          "uniques": 2
+        },
+        "2026-11-19": {
+          "count": 14,
+          "uniques": 2
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 3,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 3,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 24,
+          "uniques": 2
+        },
+        "2026-11-25": {
+          "count": 35,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 14,
+          "uniques": 2
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:20+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/dbus-service-template": {
+      "clones": {
+        "2026-11-13": {
+          "count": 133,
+          "uniques": 33
+        },
+        "2026-11-14": {
+          "count": 116,
+          "uniques": 24
+        },
+        "2026-11-15": {
+          "count": 133,
+          "uniques": 30
+        },
+        "2026-11-16": {
+          "count": 59,
+          "uniques": 12
+        },
+        "2026-11-17": {
+          "count": 91,
+          "uniques": 19
+        },
+        "2026-11-18": {
+          "count": 144,
+          "uniques": 31
+        },
+        "2026-11-19": {
+          "count": 79,
+          "uniques": 20
+        },
+        "2026-11-20": {
+          "count": 75,
+          "uniques": 22
+        },
+        "2026-11-21": {
+          "count": 51,
+          "uniques": 10
+        },
+        "2026-11-22": {
+          "count": 52,
+          "uniques": 15
+        },
+        "2026-11-23": {
+          "count": 25,
+          "uniques": 6
+        },
+        "2026-11-24": {
+          "count": 163,
+          "uniques": 35
+        },
+        "2026-11-25": {
+          "count": 47,
+          "uniques": 25
+        },
+        "2026-11-26": {
+          "count": 52,
+          "uniques": 13
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:20+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/document-sanitizer-ios": {
+      "clones": {
+        "2026-11-13": {
+          "count": 70,
+          "uniques": 22
+        },
+        "2026-11-14": {
+          "count": 143,
+          "uniques": 31
+        },
+        "2026-11-15": {
+          "count": 96,
+          "uniques": 24
+        },
+        "2026-11-16": {
+          "count": 55,
+          "uniques": 17
+        },
+        "2026-11-17": {
+          "count": 38,
+          "uniques": 17
+        },
+        "2026-11-18": {
+          "count": 35,
+          "uniques": 5
+        },
+        "2026-11-19": {
+          "count": 78,
+          "uniques": 30
+        },
+        "2026-11-20": {
+          "count": 20,
+          "uniques": 7
+        },
+        "2026-11-21": {
+          "count": 43,
+          "uniques": 21
+        },
+        "2026-11-22": {
+          "count": 24,
+          "uniques": 6
+        },
+        "2026-11-23": {
+          "count": 24,
+          "uniques": 9
+        },
+        "2026-11-24": {
+          "count": 30,
+          "uniques": 8
+        },
+        "2026-11-25": {
+          "count": 5,
+          "uniques": 2
+        },
+        "2026-11-26": {
+          "count": 25,
+          "uniques": 8
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:21+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/energy-data-rag-pipeline": {
+      "clones": {
+        "2026-11-13": {
+          "count": 122,
+          "uniques": 18
+        },
+        "2026-11-14": {
+          "count": 372,
+          "uniques": 54
+        },
+        "2026-11-15": {
+          "count": 145,
+          "uniques": 29
+        },
+        "2026-11-16": {
+          "count": 88,
+          "uniques": 18
+        },
+        "2026-11-17": {
+          "count": 104,
+          "uniques": 27
+        },
+        "2026-11-18": {
+          "count": 93,
+          "uniques": 27
+        },
+        "2026-11-19": {
+          "count": 81,
+          "uniques": 15
+        },
+        "2026-11-20": {
+          "count": 63,
+          "uniques": 25
+        },
+        "2026-11-21": {
+          "count": 30,
+          "uniques": 9
+        },
+        "2026-11-22": {
+          "count": 47,
+          "uniques": 21
+        },
+        "2026-11-23": {
+          "count": 24,
+          "uniques": 9
+        },
+        "2026-11-24": {
+          "count": 282,
+          "uniques": 41
+        },
+        "2026-11-25": {
+          "count": 778,
+          "uniques": 79
+        },
+        "2026-11-26": {
+          "count": 294,
+          "uniques": 79
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:22+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 6,
+          "uniques": 2
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 3,
+          "uniques": 3
+        }
+      }
+    },
+    "4alvit/epg-voice-gateway": {
+      "clones": {
+        "2026-11-13": {
+          "count": 86,
+          "uniques": 24
+        },
+        "2026-11-14": {
+          "count": 118,
+          "uniques": 15
+        },
+        "2026-11-15": {
+          "count": 114,
+          "uniques": 28
+        },
+        "2026-11-16": {
+          "count": 73,
+          "uniques": 23
+        },
+        "2026-11-17": {
+          "count": 57,
+          "uniques": 19
+        },
+        "2026-11-18": {
+          "count": 55,
+          "uniques": 11
+        },
+        "2026-11-19": {
+          "count": 61,
+          "uniques": 20
+        },
+        "2026-11-20": {
+          "count": 36,
+          "uniques": 7
+        },
+        "2026-11-21": {
+          "count": 45,
+          "uniques": 14
+        },
+        "2026-11-22": {
+          "count": 39,
+          "uniques": 9
+        },
+        "2026-11-23": {
+          "count": 50,
+          "uniques": 13
+        },
+        "2026-11-24": {
+          "count": 37,
+          "uniques": 9
+        },
+        "2026-11-25": {
+          "count": 33,
+          "uniques": 6
+        },
+        "2026-11-26": {
+          "count": 58,
+          "uniques": 13
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:22+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 3,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 6,
+          "uniques": 1
+        }
+      }
+    },
+    "4alvit/esphome-ble-sensor-patterns": {
+      "clones": {
+        "2026-11-13": {
+          "count": 143,
+          "uniques": 19
+        },
+        "2026-11-14": {
+          "count": 158,
+          "uniques": 23
+        },
+        "2026-11-15": {
+          "count": 157,
+          "uniques": 20
+        },
+        "2026-11-16": {
+          "count": 95,
+          "uniques": 16
+        },
+        "2026-11-17": {
+          "count": 114,
+          "uniques": 19
+        },
+        "2026-11-18": {
+          "count": 163,
+          "uniques": 23
+        },
+        "2026-11-19": {
+          "count": 133,
+          "uniques": 30
+        },
+        "2026-11-20": {
+          "count": 102,
+          "uniques": 18
+        },
+        "2026-11-21": {
+          "count": 108,
+          "uniques": 22
+        },
+        "2026-11-22": {
+          "count": 136,
+          "uniques": 32
+        },
+        "2026-11-23": {
+          "count": 101,
+          "uniques": 17
+        },
+        "2026-11-24": {
+          "count": 217,
+          "uniques": 30
+        },
+        "2026-11-25": {
+          "count": 70,
+          "uniques": 24
+        },
+        "2026-11-26": {
+          "count": 127,
+          "uniques": 21
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:23+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/fastapi-mqtt-gateway": {
+      "clones": {
+        "2026-11-13": {
+          "count": 107,
+          "uniques": 15
+        },
+        "2026-11-14": {
+          "count": 100,
+          "uniques": 21
+        },
+        "2026-11-15": {
+          "count": 58,
+          "uniques": 14
+        },
+        "2026-11-16": {
+          "count": 122,
+          "uniques": 16
+        },
+        "2026-11-17": {
+          "count": 98,
+          "uniques": 29
+        },
+        "2026-11-18": {
+          "count": 112,
+          "uniques": 21
+        },
+        "2026-11-19": {
+          "count": 60,
+          "uniques": 17
+        },
+        "2026-11-20": {
+          "count": 92,
+          "uniques": 30
+        },
+        "2026-11-21": {
+          "count": 57,
+          "uniques": 15
+        },
+        "2026-11-22": {
+          "count": 63,
+          "uniques": 19
+        },
+        "2026-11-23": {
+          "count": 62,
+          "uniques": 16
+        },
+        "2026-11-24": {
+          "count": 189,
+          "uniques": 35
+        },
+        "2026-11-25": {
+          "count": 108,
+          "uniques": 33
+        },
+        "2026-11-26": {
+          "count": 77,
+          "uniques": 14
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:24+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 6,
+          "uniques": 6
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/github-deploy-webhook": {
+      "clones": {
+        "2026-11-13": {
+          "count": 8,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 7,
+          "uniques": 3
+        },
+        "2026-11-16": {
+          "count": 3,
+          "uniques": 2
+        },
+        "2026-11-17": {
+          "count": 6,
+          "uniques": 2
+        },
+        "2026-11-18": {
+          "count": 7,
+          "uniques": 2
+        },
+        "2026-11-19": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 5,
+          "uniques": 2
+        },
+        "2026-11-25": {
+          "count": 3,
+          "uniques": 2
+        },
+        "2026-11-26": {
+          "count": 2,
+          "uniques": 1
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:25+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/google-home-voice-stats": {
+      "clones": {
+        "2026-11-13": {
+          "count": 182,
+          "uniques": 29
+        },
+        "2026-11-14": {
+          "count": 146,
+          "uniques": 29
+        },
+        "2026-11-15": {
+          "count": 162,
+          "uniques": 39
+        },
+        "2026-11-16": {
+          "count": 96,
+          "uniques": 24
+        },
+        "2026-11-17": {
+          "count": 123,
+          "uniques": 23
+        },
+        "2026-11-18": {
+          "count": 138,
+          "uniques": 21
+        },
+        "2026-11-19": {
+          "count": 85,
+          "uniques": 16
+        },
+        "2026-11-20": {
+          "count": 109,
+          "uniques": 29
+        },
+        "2026-11-21": {
+          "count": 74,
+          "uniques": 13
+        },
+        "2026-11-22": {
+          "count": 76,
+          "uniques": 11
+        },
+        "2026-11-23": {
+          "count": 83,
+          "uniques": 17
+        },
+        "2026-11-24": {
+          "count": 188,
+          "uniques": 30
+        },
+        "2026-11-25": {
+          "count": 126,
+          "uniques": 35
+        },
+        "2026-11-26": {
+          "count": 123,
+          "uniques": 26
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:26+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 1,
+          "uniques": 1
+        }
+      }
+    },
+    "4alvit/h3-openwrt-backup": {
+      "clones": {
+        "2026-11-13": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 5,
+          "uniques": 1
+        },
+        "2026-11-16": {
+          "count": 3,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 8,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 5,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 2,
+          "uniques": 1
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:27+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/home-assistant-k3s": {
+      "clones": {
+        "2026-11-13": {
+          "count": 11,
+          "uniques": 2
+        },
+        "2026-11-14": {
+          "count": 8,
+          "uniques": 3
+        },
+        "2026-11-15": {
+          "count": 24,
+          "uniques": 3
+        },
+        "2026-11-16": {
+          "count": 8,
+          "uniques": 2
+        },
+        "2026-11-17": {
+          "count": 21,
+          "uniques": 3
+        },
+        "2026-11-18": {
+          "count": 16,
+          "uniques": 2
+        },
+        "2026-11-19": {
+          "count": 14,
+          "uniques": 2
+        },
+        "2026-11-20": {
+          "count": 3,
+          "uniques": 1
+        },
+        "2026-11-21": {
+          "count": 7,
+          "uniques": 2
+        },
+        "2026-11-22": {
+          "count": 22,
+          "uniques": 2
+        },
+        "2026-11-23": {
+          "count": 6,
+          "uniques": 2
+        },
+        "2026-11-24": {
+          "count": 11,
+          "uniques": 2
+        },
+        "2026-11-25": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 13,
+          "uniques": 2
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:27+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 18,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/house-fiber-atlas": {
+      "clones": {
+        "2026-11-13": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-16": {
+          "count": 4,
+          "uniques": 3
+        },
+        "2026-11-17": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 7,
+          "uniques": 2
+        },
+        "2026-11-19": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 2,
+          "uniques": 1
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:28+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/iot-project-builder-profile": {
+      "clones": {
+        "2026-11-13": {
+          "count": 184,
+          "uniques": 26
+        },
+        "2026-11-14": {
+          "count": 167,
+          "uniques": 32
+        },
+        "2026-11-15": {
+          "count": 158,
+          "uniques": 29
+        },
+        "2026-11-16": {
+          "count": 89,
+          "uniques": 17
+        },
+        "2026-11-17": {
+          "count": 119,
+          "uniques": 26
+        },
+        "2026-11-18": {
+          "count": 124,
+          "uniques": 13
+        },
+        "2026-11-19": {
+          "count": 121,
+          "uniques": 33
+        },
+        "2026-11-20": {
+          "count": 73,
+          "uniques": 13
+        },
+        "2026-11-21": {
+          "count": 115,
+          "uniques": 32
+        },
+        "2026-11-22": {
+          "count": 88,
+          "uniques": 21
+        },
+        "2026-11-23": {
+          "count": 111,
+          "uniques": 31
+        },
+        "2026-11-24": {
+          "count": 232,
+          "uniques": 45
+        },
+        "2026-11-25": {
+          "count": 113,
+          "uniques": 29
+        },
+        "2026-11-26": {
+          "count": 126,
+          "uniques": 26
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:29+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/k3s": {
+      "clones": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:30+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/k3s-self-healing": {
+      "clones": {
+        "2026-11-13": {
+          "count": 6,
+          "uniques": 2
+        },
+        "2026-11-14": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 18,
+          "uniques": 3
+        },
+        "2026-11-16": {
+          "count": 6,
+          "uniques": 3
+        },
+        "2026-11-17": {
+          "count": 13,
+          "uniques": 2
+        },
+        "2026-11-18": {
+          "count": 15,
+          "uniques": 2
+        },
+        "2026-11-19": {
+          "count": 31,
+          "uniques": 3
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-22": {
+          "count": 19,
+          "uniques": 3
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 14,
+          "uniques": 2
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 7,
+          "uniques": 1
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:30+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 5,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/mcp-venus-os": {
+      "clones": {
+        "2026-11-13": {
+          "count": 105,
+          "uniques": 19
+        },
+        "2026-11-14": {
+          "count": 251,
+          "uniques": 30
+        },
+        "2026-11-15": {
+          "count": 166,
+          "uniques": 35
+        },
+        "2026-11-16": {
+          "count": 75,
+          "uniques": 13
+        },
+        "2026-11-17": {
+          "count": 181,
+          "uniques": 46
+        },
+        "2026-11-18": {
+          "count": 161,
+          "uniques": 41
+        },
+        "2026-11-19": {
+          "count": 68,
+          "uniques": 16
+        },
+        "2026-11-20": {
+          "count": 109,
+          "uniques": 29
+        },
+        "2026-11-21": {
+          "count": 51,
+          "uniques": 6
+        },
+        "2026-11-22": {
+          "count": 86,
+          "uniques": 26
+        },
+        "2026-11-23": {
+          "count": 51,
+          "uniques": 11
+        },
+        "2026-11-24": {
+          "count": 185,
+          "uniques": 34
+        },
+        "2026-11-25": {
+          "count": 140,
+          "uniques": 40
+        },
+        "2026-11-26": {
+          "count": 201,
+          "uniques": 25
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:31+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/mqtt-observability-opentelemetry": {
+      "clones": {
+        "2026-11-13": {
+          "count": 127,
+          "uniques": 19
+        },
+        "2026-11-14": {
+          "count": 196,
+          "uniques": 19
+        },
+        "2026-11-15": {
+          "count": 157,
+          "uniques": 24
+        },
+        "2026-11-16": {
+          "count": 140,
+          "uniques": 37
+        },
+        "2026-11-17": {
+          "count": 138,
+          "uniques": 21
+        },
+        "2026-11-18": {
+          "count": 105,
+          "uniques": 21
+        },
+        "2026-11-19": {
+          "count": 103,
+          "uniques": 19
+        },
+        "2026-11-20": {
+          "count": 48,
+          "uniques": 6
+        },
+        "2026-11-21": {
+          "count": 77,
+          "uniques": 20
+        },
+        "2026-11-22": {
+          "count": 50,
+          "uniques": 6
+        },
+        "2026-11-23": {
+          "count": 82,
+          "uniques": 21
+        },
+        "2026-11-24": {
+          "count": 236,
+          "uniques": 37
+        },
+        "2026-11-25": {
+          "count": 156,
+          "uniques": 45
+        },
+        "2026-11-26": {
+          "count": 125,
+          "uniques": 13
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:31+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 2,
+          "uniques": 2
+        }
+      }
+    },
+    "4alvit/robinhood": {
+      "clones": {
+        "2026-11-13": {
+          "count": 8,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 11,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 52,
+          "uniques": 2
+        },
+        "2026-11-16": {
+          "count": 38,
+          "uniques": 2
+        },
+        "2026-11-17": {
+          "count": 8,
+          "uniques": 2
+        },
+        "2026-11-18": {
+          "count": 20,
+          "uniques": 2
+        },
+        "2026-11-19": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 25,
+          "uniques": 2
+        },
+        "2026-11-23": {
+          "count": 14,
+          "uniques": 2
+        },
+        "2026-11-24": {
+          "count": 39,
+          "uniques": 2
+        },
+        "2026-11-25": {
+          "count": 9,
+          "uniques": 2
+        },
+        "2026-11-26": {
+          "count": 5,
+          "uniques": 2
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:32+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 3,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/room-inventory-ios": {
+      "clones": {
+        "2026-11-13": {
+          "count": 44,
+          "uniques": 6
+        },
+        "2026-11-14": {
+          "count": 142,
+          "uniques": 19
+        },
+        "2026-11-15": {
+          "count": 121,
+          "uniques": 21
+        },
+        "2026-11-16": {
+          "count": 102,
+          "uniques": 14
+        },
+        "2026-11-17": {
+          "count": 99,
+          "uniques": 22
+        },
+        "2026-11-18": {
+          "count": 98,
+          "uniques": 20
+        },
+        "2026-11-19": {
+          "count": 49,
+          "uniques": 15
+        },
+        "2026-11-20": {
+          "count": 40,
+          "uniques": 3
+        },
+        "2026-11-21": {
+          "count": 62,
+          "uniques": 16
+        },
+        "2026-11-22": {
+          "count": 54,
+          "uniques": 10
+        },
+        "2026-11-23": {
+          "count": 38,
+          "uniques": 9
+        },
+        "2026-11-24": {
+          "count": 47,
+          "uniques": 8
+        },
+        "2026-11-25": {
+          "count": 33,
+          "uniques": 5
+        },
+        "2026-11-26": {
+          "count": 248,
+          "uniques": 37
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:33+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 9,
+          "uniques": 1
+        }
+      }
+    },
+    "4alvit/ruview-home-sensing": {
+      "clones": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 3,
+          "uniques": 2
+        },
+        "2026-11-15": {
+          "count": 8,
+          "uniques": 2
+        },
+        "2026-11-16": {
+          "count": 4,
+          "uniques": 2
+        },
+        "2026-11-17": {
+          "count": 9,
+          "uniques": 2
+        },
+        "2026-11-18": {
+          "count": 15,
+          "uniques": 2
+        },
+        "2026-11-19": {
+          "count": 6,
+          "uniques": 2
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 7,
+          "uniques": 2
+        },
+        "2026-11-23": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 10,
+          "uniques": 2
+        },
+        "2026-11-25": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:33+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 4,
+          "uniques": 2
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/solar-forecast-langgraph": {
+      "clones": {
+        "2026-11-13": {
+          "count": 74,
+          "uniques": 8
+        },
+        "2026-11-14": {
+          "count": 90,
+          "uniques": 17
+        },
+        "2026-11-15": {
+          "count": 90,
+          "uniques": 26
+        },
+        "2026-11-16": {
+          "count": 135,
+          "uniques": 23
+        },
+        "2026-11-17": {
+          "count": 71,
+          "uniques": 14
+        },
+        "2026-11-18": {
+          "count": 105,
+          "uniques": 25
+        },
+        "2026-11-19": {
+          "count": 103,
+          "uniques": 26
+        },
+        "2026-11-20": {
+          "count": 44,
+          "uniques": 6
+        },
+        "2026-11-21": {
+          "count": 68,
+          "uniques": 16
+        },
+        "2026-11-22": {
+          "count": 54,
+          "uniques": 16
+        },
+        "2026-11-23": {
+          "count": 49,
+          "uniques": 14
+        },
+        "2026-11-24": {
+          "count": 147,
+          "uniques": 16
+        },
+        "2026-11-25": {
+          "count": 136,
+          "uniques": 46
+        },
+        "2026-11-26": {
+          "count": 88,
+          "uniques": 21
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:34+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 2,
+          "uniques": 2
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 3,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 5,
+          "uniques": 5
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 2,
+          "uniques": 2
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/speeddial": {
+      "clones": {
+        "2026-11-13": {
+          "count": 8,
+          "uniques": 6
+        },
+        "2026-11-14": {
+          "count": 33,
+          "uniques": 8
+        },
+        "2026-11-15": {
+          "count": 6,
+          "uniques": 4
+        },
+        "2026-11-16": {
+          "count": 3,
+          "uniques": 2
+        },
+        "2026-11-17": {
+          "count": 55,
+          "uniques": 4
+        },
+        "2026-11-18": {
+          "count": 32,
+          "uniques": 12
+        },
+        "2026-11-19": {
+          "count": 30,
+          "uniques": 16
+        },
+        "2026-11-20": {
+          "count": 4,
+          "uniques": 3
+        },
+        "2026-11-21": {
+          "count": 4,
+          "uniques": 3
+        },
+        "2026-11-22": {
+          "count": 5,
+          "uniques": 2
+        },
+        "2026-11-23": {
+          "count": 4,
+          "uniques": 3
+        },
+        "2026-11-24": {
+          "count": 63,
+          "uniques": 6
+        },
+        "2026-11-25": {
+          "count": 18,
+          "uniques": 11
+        },
+        "2026-11-26": {
+          "count": 10,
+          "uniques": 9
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:35+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 15,
+          "uniques": 15
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 2,
+          "uniques": 2
+        },
+        "2026-11-20": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/speeddial-private": {
+      "clones": {
+        "2026-11-13": {
+          "count": 8,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 11,
+          "uniques": 2
+        },
+        "2026-11-16": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 16,
+          "uniques": 2
+        },
+        "2026-11-18": {
+          "count": 11,
+          "uniques": 2
+        },
+        "2026-11-19": {
+          "count": 8,
+          "uniques": 2
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 8,
+          "uniques": 2
+        },
+        "2026-11-25": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 2,
+          "uniques": 1
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:36+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/terraform-cloudflare-alvit": {
+      "clones": {
+        "2026-11-13": {
+          "count": 6,
+          "uniques": 3
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-16": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 10,
+          "uniques": 3
+        },
+        "2026-11-19": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 6,
+          "uniques": 3
+        },
+        "2026-11-23": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 5,
+          "uniques": 3
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:37+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/terraform-github-4alvit": {
+      "clones": {
+        "2026-11-13": {
+          "count": 31,
+          "uniques": 8
+        },
+        "2026-11-14": {
+          "count": 110,
+          "uniques": 20
+        },
+        "2026-11-15": {
+          "count": 84,
+          "uniques": 21
+        },
+        "2026-11-16": {
+          "count": 46,
+          "uniques": 13
+        },
+        "2026-11-17": {
+          "count": 63,
+          "uniques": 16
+        },
+        "2026-11-18": {
+          "count": 58,
+          "uniques": 11
+        },
+        "2026-11-19": {
+          "count": 59,
+          "uniques": 18
+        },
+        "2026-11-20": {
+          "count": 55,
+          "uniques": 16
+        },
+        "2026-11-21": {
+          "count": 43,
+          "uniques": 12
+        },
+        "2026-11-22": {
+          "count": 51,
+          "uniques": 15
+        },
+        "2026-11-23": {
+          "count": 53,
+          "uniques": 17
+        },
+        "2026-11-24": {
+          "count": 59,
+          "uniques": 22
+        },
+        "2026-11-25": {
+          "count": 41,
+          "uniques": 13
+        },
+        "2026-11-26": {
+          "count": 41,
+          "uniques": 11
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:38+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/terraform-github-ha-homelab": {
+      "clones": {
+        "2026-11-13": {
+          "count": 25,
+          "uniques": 7
+        },
+        "2026-11-14": {
+          "count": 70,
+          "uniques": 19
+        },
+        "2026-11-15": {
+          "count": 74,
+          "uniques": 22
+        },
+        "2026-11-16": {
+          "count": 55,
+          "uniques": 20
+        },
+        "2026-11-17": {
+          "count": 44,
+          "uniques": 12
+        },
+        "2026-11-18": {
+          "count": 54,
+          "uniques": 18
+        },
+        "2026-11-19": {
+          "count": 42,
+          "uniques": 14
+        },
+        "2026-11-20": {
+          "count": 26,
+          "uniques": 9
+        },
+        "2026-11-21": {
+          "count": 19,
+          "uniques": 12
+        },
+        "2026-11-22": {
+          "count": 14,
+          "uniques": 7
+        },
+        "2026-11-23": {
+          "count": 3,
+          "uniques": 2
+        },
+        "2026-11-24": {
+          "count": 6,
+          "uniques": 5
+        },
+        "2026-11-25": {
+          "count": 10,
+          "uniques": 6
+        },
+        "2026-11-26": {
+          "count": 7,
+          "uniques": 6
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:38+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 3,
+          "uniques": 3
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/terraform-github-open-ott-play": {
+      "clones": {
+        "2026-11-13": {
+          "count": 58,
+          "uniques": 19
+        },
+        "2026-11-14": {
+          "count": 86,
+          "uniques": 12
+        },
+        "2026-11-15": {
+          "count": 117,
+          "uniques": 36
+        },
+        "2026-11-16": {
+          "count": 55,
+          "uniques": 19
+        },
+        "2026-11-17": {
+          "count": 55,
+          "uniques": 10
+        },
+        "2026-11-18": {
+          "count": 93,
+          "uniques": 21
+        },
+        "2026-11-19": {
+          "count": 82,
+          "uniques": 21
+        },
+        "2026-11-20": {
+          "count": 35,
+          "uniques": 6
+        },
+        "2026-11-21": {
+          "count": 143,
+          "uniques": 31
+        },
+        "2026-11-22": {
+          "count": 65,
+          "uniques": 19
+        },
+        "2026-11-23": {
+          "count": 51,
+          "uniques": 16
+        },
+        "2026-11-24": {
+          "count": 54,
+          "uniques": 13
+        },
+        "2026-11-25": {
+          "count": 65,
+          "uniques": 23
+        },
+        "2026-11-26": {
+          "count": 41,
+          "uniques": 10
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:39+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/terraform-github-victron": {
+      "clones": {
+        "2026-11-13": {
+          "count": 35,
+          "uniques": 7
+        },
+        "2026-11-14": {
+          "count": 95,
+          "uniques": 21
+        },
+        "2026-11-15": {
+          "count": 87,
+          "uniques": 19
+        },
+        "2026-11-16": {
+          "count": 80,
+          "uniques": 29
+        },
+        "2026-11-17": {
+          "count": 198,
+          "uniques": 31
+        },
+        "2026-11-18": {
+          "count": 74,
+          "uniques": 18
+        },
+        "2026-11-19": {
+          "count": 73,
+          "uniques": 25
+        },
+        "2026-11-20": {
+          "count": 60,
+          "uniques": 16
+        },
+        "2026-11-21": {
+          "count": 46,
+          "uniques": 14
+        },
+        "2026-11-22": {
+          "count": 47,
+          "uniques": 12
+        },
+        "2026-11-23": {
+          "count": 69,
+          "uniques": 23
+        },
+        "2026-11-24": {
+          "count": 56,
+          "uniques": 18
+        },
+        "2026-11-25": {
+          "count": 60,
+          "uniques": 20
+        },
+        "2026-11-26": {
+          "count": 49,
+          "uniques": 14
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:40+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/terraform-oracle-oci": {
+      "clones": {
+        "2026-11-13": {
+          "count": 8,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 21,
+          "uniques": 3
+        },
+        "2026-11-16": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 12,
+          "uniques": 2
+        },
+        "2026-11-19": {
+          "count": 6,
+          "uniques": 3
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 9,
+          "uniques": 3
+        },
+        "2026-11-23": {
+          "count": 6,
+          "uniques": 2
+        },
+        "2026-11-24": {
+          "count": 10,
+          "uniques": 3
+        },
+        "2026-11-25": {
+          "count": 6,
+          "uniques": 3
+        },
+        "2026-11-26": {
+          "count": 6,
+          "uniques": 3
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:40+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 3,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/terraform-oracle-oci-alvit": {
+      "clones": {
+        "2026-11-13": {
+          "count": 7,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 29,
+          "uniques": 3
+        },
+        "2026-11-16": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 5,
+          "uniques": 2
+        },
+        "2026-11-18": {
+          "count": 19,
+          "uniques": 2
+        },
+        "2026-11-19": {
+          "count": 11,
+          "uniques": 3
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 14,
+          "uniques": 3
+        },
+        "2026-11-25": {
+          "count": 8,
+          "uniques": 3
+        },
+        "2026-11-26": {
+          "count": 5,
+          "uniques": 2
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:41+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/terraform-portainer-synology": {
+      "clones": {
+        "2026-11-13": {
+          "count": 5,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 12,
+          "uniques": 2
+        },
+        "2026-11-16": {
+          "count": 3,
+          "uniques": 2
+        },
+        "2026-11-17": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-19": {
+          "count": 4,
+          "uniques": 2
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 3,
+          "uniques": 2
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:42+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/terraform-synology-alvit": {
+      "clones": {
+        "2026-11-13": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-14": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-16": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-17": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-18": {
+          "count": 6,
+          "uniques": 2
+        },
+        "2026-11-19": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 6,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-24": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-25": {
+          "count": 2,
+          "uniques": 1
+        },
+        "2026-11-26": {
+          "count": 2,
+          "uniques": 1
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:42+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/travel-documents-ios": {
+      "clones": {
+        "2026-11-13": {
+          "count": 51,
+          "uniques": 17
+        },
+        "2026-11-14": {
+          "count": 100,
+          "uniques": 23
+        },
+        "2026-11-15": {
+          "count": 72,
+          "uniques": 19
+        },
+        "2026-11-16": {
+          "count": 43,
+          "uniques": 13
+        },
+        "2026-11-17": {
+          "count": 60,
+          "uniques": 16
+        },
+        "2026-11-18": {
+          "count": 42,
+          "uniques": 7
+        },
+        "2026-11-19": {
+          "count": 83,
+          "uniques": 16
+        },
+        "2026-11-20": {
+          "count": 11,
+          "uniques": 2
+        },
+        "2026-11-21": {
+          "count": 58,
+          "uniques": 19
+        },
+        "2026-11-22": {
+          "count": 35,
+          "uniques": 5
+        },
+        "2026-11-23": {
+          "count": 28,
+          "uniques": 10
+        },
+        "2026-11-24": {
+          "count": 25,
+          "uniques": 10
+        },
+        "2026-11-25": {
+          "count": 4,
+          "uniques": 2
+        },
+        "2026-11-26": {
+          "count": 21,
+          "uniques": 4
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-11-28T03:58:43+00:00"
+      },
+      "views": {
+        "2026-11-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-14": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-11-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-16": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-17": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-18": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-19": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-20": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-21": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-22": {
+          "count": 4,
+          "uniques": 1
+        },
+        "2026-11-23": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-24": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-25": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-11-26": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    }
+  },
+  "updatedAt": "2026-11-28T03:58:43+00:00"
+}
