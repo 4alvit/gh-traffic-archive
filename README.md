@@ -52,6 +52,12 @@ after 00:30 UTC, once the previous day is closed and finalised) and on
 
 `concurrency` prevents two runs from collecting at the same time.
 
+A run that observes no change writes nothing: the sync timestamps are only
+refreshed when a day row is added or corrected, so an idle schedule produces no
+commit instead of one timestamp-only commit per day. If you change the merge
+logic, keep that property — replaying identical data through `upsert_window`
+must report zero changes.
+
 ### Why a PAT and not the workflow's own token
 
 `GITHUB_TOKEN` is scoped to the repository the workflow runs in. Reading another
