@@ -30,3 +30,5 @@ tmp/
 # Generated dashboard: rebuild with `python3 report.py` rather than committing
 # a 10 KB HTML file that changes on every snapshot.
 report.html
+
+AGENTS.md
