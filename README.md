@@ -162,7 +162,17 @@ public without a password.
   This repo commits on most days, which resets the clock — but *only if runs
   keep succeeding*. After a long failure (e.g. an expired PAT) or a very quiet
   period, re-enable the workflow from the Actions tab. `workflow_dispatch`
-  always works as a manual fallback.
+  works as a manual fallback as long as the account can start hosted jobs (see
+  the billing note below).
+* **Runs are billed to the account.** This repository is private, so every
+  GitHub-hosted run is charged against the account's Actions minutes and
+  spending limit. If a payment fails or the limit is reached, GitHub refuses to
+  start the job: the run finishes in a few seconds with **zero steps** and the
+  annotation *"The job was not started because recent account payments have
+  failed or your spending limit needs to be increased"*. No dispatch, retry, or
+  workflow edit bypasses that — fix the billing, then recover the gap with
+  `python3 snapshot.py` locally while the days are still inside the 14-day
+  window. Public repositories are unaffected; self-hosted labels still start.
 * **Per-day uniques are not people.** See "How to read the numbers".
 * **Renames/transfers** start a new key; old rows are kept under the old name.
 * **Archived repos are skipped** when listing (their traffic is frozen anyway).
