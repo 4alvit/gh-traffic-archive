@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-11T23:42:16+00:00",
+  "generatedAt": "2026-12-12T02:01:49+00:00",
   "note": "uniques are per-day unique actors; summing days overcounts people",
   "owners": {
     "4alvit": {
-      "clones": 29930,
+      "clones": 28367,
       "first": "2026-11-26",
       "last": "2026-12-09",
-      "repos": 39,
+      "repos": 23,
       "reposWithErrors": 0,
-      "uniqueClonersPerDaySum": 6530,
-      "uniqueVisitorsPerDaySum": 140,
-      "views": 432
+      "uniqueClonersPerDaySum": 6368,
+      "uniqueVisitorsPerDaySum": 129,
+      "views": 241
     },
     "ha-homelab": {
-      "clones": 44005,
+      "clones": 43668,
       "first": "2026-11-26",
       "last": "2026-12-09",
-      "repos": 35,
+      "repos": 31,
       "reposWithErrors": 0,
-      "uniqueClonersPerDaySum": 8570,
+      "uniqueClonersPerDaySum": 8526,
       "uniqueVisitorsPerDaySum": 363,
       "views": 622
     },
@@ -296,11 +296,11 @@
     }
   ],
   "totals": {
-    "clones": 172436,
-    "repos": 112,
-    "uniqueClonersPerDaySum": 30180,
-    "uniqueVisitorsPerDaySum": 1422,
-    "views": 2949
+    "clones": 170536,
+    "repos": 92,
+    "uniqueClonersPerDaySum": 29974,
+    "uniqueVisitorsPerDaySum": 1411,
+    "views": 2758
   },
   "windowDays": 14
 }
