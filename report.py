@@ -224,9 +224,11 @@ a {{ color:var(--accent); }}
 <p class="muted">Built-in analytics, per site, in the here.now account panel.
 No public API for it, so it is not merged here.</p>
 
-<p class="note">Views count bots, README renders and previews. Clones plus unique
-cloners are the more honest signal of real interest. Unique counts are per day,
-so summing 14 days overcounts anyone who returned.</p>
+<p class="note">The archive covers public repositories only: traffic on a private repository is
+visible to its owner and nobody else, so it would measure an audience of one.
+Views count bots, README renders and previews. Clones plus unique cloners are the
+more honest signal of real interest. Unique counts are per day, so summing 14 days
+overcounts anyone who returned.</p>
 </main></body></html>
 """
 

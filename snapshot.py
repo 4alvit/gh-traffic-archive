@@ -1,6 +1,13 @@
 #!/usr/bin/env python3
 """Durably archive GitHub repository traffic (views/clones) before it expires.
 
+Scope: **public repositories only**. Traffic on a private repository is visible
+to its owner and to nobody else, so archiving it measures an audience of one
+and then publishes an inventory of private infrastructure. Every repository's
+visibility is resolved through the API (`GET /orgs/{owner}/repos` and
+`GET /user/repos` return `visibility`/`private` per repository); private ones
+are skipped by name count only, never collected and never named in the output.
+
 GitHub's REST API only reports the last 14 days of traffic and keeps no
 longer history, so a day that is not captured is gone permanently. This tool
 upserts that trailing window into one JSON file per owner, keyed by ISO date.
@@ -14,14 +21,17 @@ Re-running is always safe:
     the run.
 
 Usage:
-    python3 snapshot.py                     # refresh all owners
+    python3 snapshot.py                     # refresh all owners (public repositories)
     python3 snapshot.py --owner ha-homelab  # one owner
     python3 snapshot.py --summary           # offline report from the archive
     python3 snapshot.py --summary --days 7
+    python3 snapshot.py --prune-private     # drop archived rows for private repos
 
-Auth: set GITHUB_TOKEN (fine-grained PAT with Administration: read on every
-owner) or fall back to the gh CLI session. Traffic endpoints require push/
-Administration access per repository; without it they return 403.
+Auth: set GITHUB_TOKEN (fine-grained PAT with Administration: read on the public
+repositories of every owner) or fall back to the gh CLI session. Traffic
+endpoints require push/Administration access per repository; without it they
+return 403. The token never needs access to private repositories: they are
+reported as skipped, never requested.
 
 Standard library only.
 """
@@ -145,8 +155,22 @@ def api(path: str, auth: tuple[str | None, str], retries: int = 3):
 
 
 # --------------------------------------------------------------------------- repos
-def list_repos(owner: str, auth) -> list[str]:
-    """All non-archived repos for an owner. Falls back to /user/repos for a user."""
+def repo_is_public(repo: dict) -> bool:
+    """Visibility as the API reports it. Unknown counts as not public: the
+    archive must never collect a repository it cannot prove is public."""
+    visibility = str(repo.get("visibility") or "").strip().lower()
+    if visibility:
+        return visibility == "public"
+    return repo.get("private") is False
+
+
+def list_repos(owner: str, auth) -> list[dict]:
+    """Non-archived repos for an owner, with their API-reported visibility.
+
+    Falls back to /user/repos for a user account. The listing is also the
+    visibility resolution: every repository object carries `visibility` and
+    `private`, so no second call per repository is needed.
+    """
     endpoints = [f"/orgs/{owner}/repos?per_page=100&type=all"]
     pages: list[dict] = []
     used_user_endpoint = False
@@ -169,12 +193,11 @@ def list_repos(owner: str, auth) -> list[str]:
         if len(data) < 100 or page >= 10:
             break
         page += 1
-    names = []
-    for repo in pages:
-        full = repo.get("full_name") or ""
-        if full and not repo.get("archived"):
-            names.append(full)
-    return sorted(names)
+    repos = [
+        repo for repo in pages
+        if repo.get("full_name") and not repo.get("archived")
+    ]
+    return sorted(repos, key=lambda repo: repo["full_name"])
 
 
 # --------------------------------------------------------------------------- archive
@@ -242,15 +265,23 @@ def upsert_window(archive: dict, repo: str, kind: str, payload: dict) -> tuple[i
 def snapshot(owners: list[str], data_dir: Path, auth) -> int:
     data_dir.mkdir(parents=True, exist_ok=True)
     failures = 0
+    collected_total = private_total = 0
     for owner in owners:
         print(f"[{owner}]")
         try:
-            repos = list_repos(owner, auth)
+            listed = list_repos(owner, auth)
         except ApiError as exc:
             print(f"  ! cannot list repositories: {exc}", file=sys.stderr)
             failures += 1
             continue
-        print(f"  {len(repos)} active repositories")
+        public = [repo for repo in listed if repo_is_public(repo)]
+        private = len(listed) - len(public)
+        collected_total += len(public)
+        private_total += private
+        # Counts only: a private repository's name must not reach the run log.
+        print(f"  {len(listed)} active repositories: {len(public)} public (collected), "
+              f"{private} private (skipped)")
+        repos = [repo["full_name"] for repo in public]
         path = data_dir / f"{owner}.json"
         archive = load_owner(path, owner)
         known = set(archive["repos"])
@@ -290,9 +321,59 @@ def snapshot(owners: list[str], data_dir: Path, auth) -> int:
         path.write_text(json.dumps(archive, indent=2, sort_keys=True) + "\n")
         note = f"  +{added} new day-rows, {corrected} corrected"
         if denied:
-            note += f", {denied} denied (no push/admin access)"
+            note += f", {denied} denied (no push/admin access to a public repo)"
         print(f"{note} -> {path}")
+    print(f"scope: public repositories only — {collected_total} collected, "
+          f"{private_total} private repositories skipped (never requested)")
     return failures
+
+
+# --------------------------------------------------------------------------- prune
+def prune_private(data_dir: Path, owners: list[str], auth) -> tuple[int, int]:
+    """Delete archived rows for repositories the API now reports as private.
+
+    The daily snapshot only skips private repositories; it never deletes stored
+    days, because a transient API answer must not destroy history. Bringing the
+    files in line is therefore an explicit, local operation. A repository that
+    the API cannot be asked about (403/404 — deleted, renamed, or invisible to
+    this token) keeps its rows: absence of evidence is not evidence of privacy.
+
+    Returns (private repositories removed, day-rows removed). Names are not
+    printed, for the same reason the snapshot does not print them.
+    """
+    removed_repos = removed_rows = 0
+    for owner in owners:
+        path = data_dir / f"{owner}.json"
+        if not path.exists():
+            continue
+        archive = load_owner(path, owner)
+        private: list[str] = []
+        for full in sorted(archive["repos"]):
+            try:
+                repo = api(f"/repos/{full}", auth)
+            except ApiError as exc:
+                if exc.status in (403, 404):
+                    continue
+                raise
+            if not repo_is_public(repo):
+                private.append(full)
+        rows = 0
+        for full in private:
+            entry = archive["repos"].pop(full)
+            rows += sum(len(entry.get(kind) or {}) for kind in ("views", "clones"))
+        if not private:
+            print(f"[{owner}] 0 private repositories archived")
+            continue
+        known = archive.get("reposKnown")
+        if isinstance(known, list):
+            archive["reposKnown"] = [name for name in known if name not in private]
+        archive["updatedAt"] = utcnow()
+        path.write_text(json.dumps(archive, indent=2, sort_keys=True) + "\n")
+        removed_repos += len(private)
+        removed_rows += rows
+        print(f"[{owner}] pruned {len(private)} private repositories, {rows} day-rows "
+              f"({len(archive['repos'])} public repositories left)")
+    return removed_repos, removed_rows
 
 
 # --------------------------------------------------------------------------- report
@@ -410,6 +491,7 @@ def print_table(data_dir: Path, days: int) -> int:
     print(f"{total['clones']} clones ({total['uniqueClonersPerDaySum']} per-day unique cloners), "
           f"{total['views']} views ({total['uniqueVisitorsPerDaySum']} per-day unique visitors)")
     print(f"latest archived day: {stale or '-'}   (GitHub keeps only {WINDOW_DAYS} days)")
+    print(f"scope: public repositories only ({len(rows)} of them; private repositories are not archived)")
     return 0
 
 
@@ -420,6 +502,8 @@ def main(argv: list[str]) -> int:
                     help=f"limit to one owner (repeatable); default {', '.join(DEFAULT_OWNERS)}")
     ap.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR)
     ap.add_argument("--summary", action="store_true", help="print a report from the archive, no network")
+    ap.add_argument("--prune-private", action="store_true",
+                    help="delete archived rows for repositories the API reports as private")
     ap.add_argument("--days", type=int, default=WINDOW_DAYS, help="window for reports (default 14)")
     ap.add_argument("--require-token", action="store_true", help="fail if GITHUB_TOKEN is unset")
     ap.add_argument("--no-summary-file", action="store_true", help="skip rewriting summary.json")
@@ -432,6 +516,17 @@ def main(argv: list[str]) -> int:
     unknown = [o for o in owners if o not in DEFAULT_OWNERS]
     if unknown:
         print(f"note: owners not in defaults: {', '.join(unknown)}", file=sys.stderr)
+
+    if args.prune_private:
+        auth = resolve_auth(args.require_token)
+        print(f"auth: {'GITHUB_TOKEN' if auth[1] == 'token' else 'gh CLI'}   data: {args.data_dir}")
+        repos, rows = prune_private(args.data_dir, owners, auth)
+        print(f"pruned {repos} private repositories and {rows} day-rows; the archive is "
+              f"public repositories only")
+        if not args.no_summary_file:
+            build_summary(args.data_dir, args.days)
+        return 0
+
     auth = resolve_auth(args.require_token)
     print(f"auth: {'GITHUB_TOKEN' if auth[1] == 'token' else 'gh CLI'}   data: {args.data_dir}")
     failures = snapshot(owners, args.data_dir, auth)

@@ -1,5 +1,10 @@
 name: traffic snapshot
 
+# Public repositories only: snapshot.py resolves each repository's visibility
+# through the API and skips private ones (counted, never named, never requested).
+# TRAFFIC_TOKEN therefore needs Administration:read on public repositories only;
+# no private-repository scope is used, and the secret's value is unchanged.
+
 on:
   schedule:
     # 03:17 UTC daily — after GitHub has finalised the previous day (UTC).
@@ -28,7 +33,8 @@ jobs:
         run: |
           if [ -z "${TRAFFIC_TOKEN}" ]; then
             echo "::error::Repository secret TRAFFIC_TOKEN is missing or empty."
-            echo "Traffic endpoints need Administration:read on all four owners; a workflow GITHUB_TOKEN is scoped to this repo only and would 403 everywhere."
+            echo "Traffic endpoints need Administration:read, and the workflow's own GITHUB_TOKEN is scoped to this repository only, so it would 403 everywhere."
+            echo "The token only needs public repositories: private ones are skipped by snapshot.py and never requested."
             echo "Create a fine-grained PAT and add it at:"
             echo "  https://github.com/4alvit/gh-traffic-archive/settings/secrets/actions/new"
             exit 1
@@ -70,9 +76,9 @@ jobs:
         if: always()
         run: |
           {
-            echo "### Archived traffic (last 14 days present in the archive)"
+            echo "### Archived traffic (public repositories only, last 14 archived days)"
             echo '```'
-            python3 snapshot.py --summary | tail -n 6 || echo "summary unavailable"
+            python3 snapshot.py --summary | tail -n 8 || echo "summary unavailable"
             echo '```'
             if [ -f report.html ]; then
               echo "Local dashboard: run \`python3 report.py && open report.html\`."
