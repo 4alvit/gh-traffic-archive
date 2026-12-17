@@ -134,10 +134,14 @@
         "2026-12-15": {
           "count": 258,
           "uniques": 49
+        },
+        "2026-12-16": {
+          "count": 308,
+          "uniques": 53
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:24+00:00"
+        "lastSyncedAt": "2026-12-17T09:51:58+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -269,6 +273,10 @@
           "uniques": 0
         },
         "2026-12-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-16": {
           "count": 0,
           "uniques": 0
         }
@@ -407,10 +415,14 @@
         "2026-12-15": {
           "count": 447,
           "uniques": 50
+        },
+        "2026-12-16": {
+          "count": 472,
+          "uniques": 52
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:25+00:00"
+        "lastSyncedAt": "2026-12-17T09:51:58+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -544,6 +556,10 @@
         "2026-12-15": {
           "count": 1,
           "uniques": 1
+        },
+        "2026-12-16": {
+          "count": 0,
+          "uniques": 0
         }
       }
     },
@@ -820,6 +836,127 @@
         }
       }
     },
+    "4alvit/claude-harness": {
+      "clones": {
+        "2026-12-03": {
+          "count": 60,
+          "uniques": 2
+        },
+        "2026-12-04": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-05": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-06": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-07": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-08": {
+          "count": 10,
+          "uniques": 1
+        },
+        "2026-12-09": {
+          "count": 248,
+          "uniques": 3
+        },
+        "2026-12-10": {
+          "count": 149,
+          "uniques": 3
+        },
+        "2026-12-11": {
+          "count": 65,
+          "uniques": 5
+        },
+        "2026-12-12": {
+          "count": 78,
+          "uniques": 3
+        },
+        "2026-12-13": {
+          "count": 60,
+          "uniques": 4
+        },
+        "2026-12-14": {
+          "count": 49,
+          "uniques": 4
+        },
+        "2026-12-15": {
+          "count": 197,
+          "uniques": 5
+        },
+        "2026-12-16": {
+          "count": 160,
+          "uniques": 8
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-12-17T09:51:59+00:00"
+      },
+      "views": {
+        "2026-12-03": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-04": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-05": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-06": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-07": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-08": {
+          "count": 3,
+          "uniques": 1
+        },
+        "2026-12-09": {
+          "count": 5,
+          "uniques": 1
+        },
+        "2026-12-10": {
+          "count": 11,
+          "uniques": 1
+        },
+        "2026-12-11": {
+          "count": 16,
+          "uniques": 1
+        },
+        "2026-12-12": {
+          "count": 8,
+          "uniques": 1
+        },
+        "2026-12-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-14": {
+          "count": 3,
+          "uniques": 1
+        },
+        "2026-12-15": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-12-16": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
     "4alvit/dbus-service-template": {
       "clones": {
         "2026-11-13": {
@@ -953,10 +1090,14 @@
         "2026-12-15": {
           "count": 287,
           "uniques": 42
+        },
+        "2026-12-16": {
+          "count": 440,
+          "uniques": 47
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:26+00:00"
+        "lastSyncedAt": "2026-12-17T09:51:59+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -1088,6 +1229,10 @@
           "uniques": 0
         },
         "2026-12-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-16": {
           "count": 0,
           "uniques": 0
         }
@@ -1226,10 +1371,14 @@
         "2026-12-15": {
           "count": 33,
           "uniques": 10
+        },
+        "2026-12-16": {
+          "count": 90,
+          "uniques": 30
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:27+00:00"
+        "lastSyncedAt": "2026-12-17T09:51:59+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -1363,6 +1512,10 @@
         "2026-12-15": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-16": {
+          "count": 1,
+          "uniques": 1
         }
       }
     },
@@ -1499,10 +1652,14 @@
         "2026-12-15": {
           "count": 486,
           "uniques": 54
+        },
+        "2026-12-16": {
+          "count": 386,
+          "uniques": 57
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:27+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:00+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -1635,6 +1792,10 @@
         },
         "2026-12-15": {
           "count": 1,
+          "uniques": 1
+        },
+        "2026-12-16": {
+          "count": 13,
           "uniques": 1
         }
       }
@@ -1772,10 +1933,14 @@
         "2026-12-15": {
           "count": 178,
           "uniques": 31
+        },
+        "2026-12-16": {
+          "count": 156,
+          "uniques": 32
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:28+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:00+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -1907,6 +2072,10 @@
           "uniques": 0
         },
         "2026-12-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-16": {
           "count": 0,
           "uniques": 0
         }
@@ -2045,10 +2214,14 @@
         "2026-12-15": {
           "count": 506,
           "uniques": 49
+        },
+        "2026-12-16": {
+          "count": 511,
+          "uniques": 49
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:28+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:00+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -2180,6 +2353,10 @@
           "uniques": 0
         },
         "2026-12-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-16": {
           "count": 0,
           "uniques": 0
         }
@@ -2318,10 +2495,14 @@
         "2026-12-15": {
           "count": 510,
           "uniques": 56
+        },
+        "2026-12-16": {
+          "count": 531,
+          "uniques": 69
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:29+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:01+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -2455,6 +2636,10 @@
         "2026-12-15": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-16": {
+          "count": 0,
+          "uniques": 0
         }
       }
     },
@@ -2583,10 +2768,14 @@
         "2026-12-15": {
           "count": 2,
           "uniques": 2
+        },
+        "2026-12-16": {
+          "count": 18,
+          "uniques": 12
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:30+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:01+00:00"
       },
       "views": {
         "2026-11-15": {
@@ -2710,6 +2899,131 @@
           "uniques": 0
         },
         "2026-12-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-16": {
+          "count": 0,
+          "uniques": 0
+        }
+      }
+    },
+    "4alvit/github-deploy-webhook": {
+      "clones": {
+        "2026-12-03": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-04": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-05": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-06": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-07": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-08": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-09": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-12-10": {
+          "count": 10,
+          "uniques": 3
+        },
+        "2026-12-11": {
+          "count": 10,
+          "uniques": 3
+        },
+        "2026-12-12": {
+          "count": 32,
+          "uniques": 3
+        },
+        "2026-12-13": {
+          "count": 11,
+          "uniques": 4
+        },
+        "2026-12-14": {
+          "count": 20,
+          "uniques": 3
+        },
+        "2026-12-15": {
+          "count": 50,
+          "uniques": 5
+        },
+        "2026-12-16": {
+          "count": 25,
+          "uniques": 5
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-12-17T09:52:01+00:00"
+      },
+      "views": {
+        "2026-12-03": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-04": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-05": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-06": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-07": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-08": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-09": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-10": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-11": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-12": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-12-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-16": {
           "count": 0,
           "uniques": 0
         }
@@ -2988,6 +3302,127 @@
         }
       }
     },
+    "4alvit/house-fiber-atlas": {
+      "clones": {
+        "2026-12-03": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-04": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-05": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-06": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-07": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-08": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-09": {
+          "count": 1,
+          "uniques": 1
+        },
+        "2026-12-10": {
+          "count": 7,
+          "uniques": 2
+        },
+        "2026-12-11": {
+          "count": 7,
+          "uniques": 2
+        },
+        "2026-12-12": {
+          "count": 30,
+          "uniques": 3
+        },
+        "2026-12-13": {
+          "count": 12,
+          "uniques": 4
+        },
+        "2026-12-14": {
+          "count": 20,
+          "uniques": 3
+        },
+        "2026-12-15": {
+          "count": 37,
+          "uniques": 5
+        },
+        "2026-12-16": {
+          "count": 28,
+          "uniques": 6
+        }
+      },
+      "meta": {
+        "lastSyncedAt": "2026-12-17T09:52:02+00:00"
+      },
+      "views": {
+        "2026-12-03": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-04": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-05": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-06": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-07": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-08": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-09": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-10": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-11": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-12": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-13": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-14": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-16": {
+          "count": 10,
+          "uniques": 1
+        }
+      }
+    },
     "4alvit/iot-project-builder-profile": {
       "clones": {
         "2026-11-13": {
@@ -3121,10 +3556,14 @@
         "2026-12-15": {
           "count": 547,
           "uniques": 64
+        },
+        "2026-12-16": {
+          "count": 575,
+          "uniques": 78
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:31+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:02+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -3258,6 +3697,10 @@
         "2026-12-15": {
           "count": 3,
           "uniques": 3
+        },
+        "2026-12-16": {
+          "count": 2,
+          "uniques": 2
         }
       }
     },
@@ -3394,10 +3837,14 @@
         "2026-12-15": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-16": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:32+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:03+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -3529,6 +3976,10 @@
           "uniques": 0
         },
         "2026-12-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-16": {
           "count": 0,
           "uniques": 0
         }
@@ -4213,10 +4664,14 @@
         "2026-12-15": {
           "count": 165,
           "uniques": 27
+        },
+        "2026-12-16": {
+          "count": 128,
+          "uniques": 18
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:33+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:04+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -4348,6 +4803,10 @@
           "uniques": 0
         },
         "2026-12-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-16": {
           "count": 0,
           "uniques": 0
         }
@@ -4486,10 +4945,14 @@
         "2026-12-15": {
           "count": 527,
           "uniques": 69
+        },
+        "2026-12-16": {
+          "count": 325,
+          "uniques": 56
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:34+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:04+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -4621,6 +5084,10 @@
           "uniques": 0
         },
         "2026-12-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-16": {
           "count": 0,
           "uniques": 0
         }
@@ -4759,10 +5226,14 @@
         "2026-12-15": {
           "count": 19,
           "uniques": 13
+        },
+        "2026-12-16": {
+          "count": 88,
+          "uniques": 24
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:35+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:05+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -4896,6 +5367,10 @@
         "2026-12-15": {
           "count": 1,
           "uniques": 1
+        },
+        "2026-12-16": {
+          "count": 0,
+          "uniques": 0
         }
       }
     },
@@ -5032,10 +5507,14 @@
         "2026-12-15": {
           "count": 388,
           "uniques": 50
+        },
+        "2026-12-16": {
+          "count": 325,
+          "uniques": 57
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:35+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:05+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -5167,6 +5646,10 @@
           "uniques": 1
         },
         "2026-12-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-16": {
           "count": 0,
           "uniques": 0
         }
@@ -5305,10 +5788,14 @@
         "2026-12-15": {
           "count": 53,
           "uniques": 20
+        },
+        "2026-12-16": {
+          "count": 281,
+          "uniques": 45
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:36+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:06+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -5440,6 +5927,10 @@
           "uniques": 0
         },
         "2026-12-15": {
+          "count": 0,
+          "uniques": 0
+        },
+        "2026-12-16": {
           "count": 0,
           "uniques": 0
         }
@@ -5578,10 +6069,14 @@
         "2026-12-15": {
           "count": 237,
           "uniques": 38
+        },
+        "2026-12-16": {
+          "count": 284,
+          "uniques": 58
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:36+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:06+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -5715,6 +6210,10 @@
         "2026-12-15": {
           "count": 2,
           "uniques": 2
+        },
+        "2026-12-16": {
+          "count": 0,
+          "uniques": 0
         }
       }
     },
@@ -5851,10 +6350,14 @@
         "2026-12-15": {
           "count": 261,
           "uniques": 44
+        },
+        "2026-12-16": {
+          "count": 247,
+          "uniques": 43
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:37+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:06+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -5988,6 +6491,10 @@
         "2026-12-15": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-16": {
+          "count": 1,
+          "uniques": 1
         }
       }
     },
@@ -6124,10 +6631,14 @@
         "2026-12-15": {
           "count": 71,
           "uniques": 22
+        },
+        "2026-12-16": {
+          "count": 94,
+          "uniques": 22
         }
       },
       "meta": {
-        "lastSyncedAt": "2026-12-16T14:25:38+00:00"
+        "lastSyncedAt": "2026-12-17T09:52:06+00:00"
       },
       "views": {
         "2026-11-13": {
@@ -6261,6 +6772,10 @@
         "2026-12-15": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-16": {
+          "count": 3,
+          "uniques": 2
         }
       }
     }
@@ -6269,6 +6784,7 @@
     "4alvit/4alvit",
     "4alvit/amazon-echo-home-voice",
     "4alvit/cisco-home-telephony",
+    "4alvit/claude-harness",
     "4alvit/dbus-service-template",
     "4alvit/document-sanitizer-ios",
     "4alvit/energy-data-rag-pipeline",
@@ -6276,7 +6792,9 @@
     "4alvit/esphome-ble-sensor-patterns",
     "4alvit/fastapi-mqtt-gateway",
     "4alvit/gh-traffic-archive",
+    "4alvit/github-deploy-webhook",
     "4alvit/google-home-voice-stats",
+    "4alvit/house-fiber-atlas",
     "4alvit/iot-project-builder-profile",
     "4alvit/k3s",
     "4alvit/mcp-venus-os",
@@ -6290,6 +6808,6 @@
     "4alvit/terraform-github-victron",
     "4alvit/travel-documents-ios"
   ],
-  "updatedAt": "2026-12-16T14:25:38+00:00",
+  "updatedAt": "2026-12-17T09:52:06+00:00",
   "windowDays": 14
 }
