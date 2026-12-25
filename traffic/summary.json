@@ -1,306 +1,306 @@
 {
-  "generatedAt": "2026-12-24T10:25:27+00:00",
+  "generatedAt": "2026-12-25T10:35:30+00:00",
   "note": "uniques are per-day unique actors; summing days overcounts people",
   "owners": {
     "4alvit": {
-      "clones": 96100,
-      "first": "2026-12-09",
-      "last": "2026-12-23",
+      "clones": 106807,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repos": 28,
       "reposWithErrors": 0,
-      "uniqueClonersPerDaySum": 14930,
-      "uniqueVisitorsPerDaySum": 108,
-      "views": 272
+      "uniqueClonersPerDaySum": 16036,
+      "uniqueVisitorsPerDaySum": 116,
+      "views": 290
     },
     "ha-homelab": {
-      "clones": 85205,
-      "first": "2026-12-09",
-      "last": "2026-12-23",
+      "clones": 90993,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repos": 33,
       "reposWithErrors": 0,
-      "uniqueClonersPerDaySum": 16430,
-      "uniqueVisitorsPerDaySum": 519,
-      "views": 731
+      "uniqueClonersPerDaySum": 17273,
+      "uniqueVisitorsPerDaySum": 571,
+      "views": 742
     },
     "open-ott-play": {
-      "clones": 62375,
-      "first": "2026-12-09",
-      "last": "2026-12-23",
+      "clones": 66480,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repos": 10,
       "reposWithErrors": 0,
-      "uniqueClonersPerDaySum": 8359,
-      "uniqueVisitorsPerDaySum": 714,
-      "views": 2039
+      "uniqueClonersPerDaySum": 8884,
+      "uniqueVisitorsPerDaySum": 741,
+      "views": 2171
     },
     "victron-venus": {
-      "clones": 211460,
-      "first": "2026-12-09",
-      "last": "2026-12-23",
+      "clones": 225392,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repos": 28,
       "reposWithErrors": 0,
-      "uniqueClonersPerDaySum": 22737,
-      "uniqueVisitorsPerDaySum": 300,
-      "views": 424
+      "uniqueClonersPerDaySum": 23333,
+      "uniqueVisitorsPerDaySum": 296,
+      "views": 396
     }
   },
   "topRepos": [
     {
-      "clones": 64719,
+      "clones": 68531,
       "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repo": "victron-venus/venus-os-ci-toolkit",
-      "uniqueClonersPerDaySum": 3517,
-      "uniqueVisitorsPerDaySum": 120,
-      "views": 176
+      "uniqueClonersPerDaySum": 3712,
+      "uniqueVisitorsPerDaySum": 114,
+      "views": 151
     },
     {
-      "clones": 20660,
+      "clones": 20258,
       "days": 14,
-      "first": "2026-12-10",
-      "last": "2026-12-23",
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repo": "open-ott-play/ottplay-foss",
-      "uniqueClonersPerDaySum": 1872,
-      "uniqueVisitorsPerDaySum": 329,
-      "views": 1323
+      "uniqueClonersPerDaySum": 1918,
+      "uniqueVisitorsPerDaySum": 340,
+      "views": 1340
     },
     {
-      "clones": 7182,
+      "clones": 7639,
       "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repo": "victron-venus/dbus-pump",
-      "uniqueClonersPerDaySum": 1134,
-      "uniqueVisitorsPerDaySum": 2,
-      "views": 2
+      "uniqueClonersPerDaySum": 1146,
+      "uniqueVisitorsPerDaySum": 3,
+      "views": 3
     },
     {
-      "clones": 9150,
+      "clones": 9615,
       "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repo": "victron-venus/inverter-dashboard-go",
-      "uniqueClonersPerDaySum": 1076,
+      "uniqueClonersPerDaySum": 1092,
       "uniqueVisitorsPerDaySum": 9,
       "views": 25
     },
     {
-      "clones": 6318,
+      "clones": 6409,
       "days": 14,
-      "first": "2026-12-10",
-      "last": "2026-12-23",
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repo": "open-ott-play/ottplay-swop",
-      "uniqueClonersPerDaySum": 1030,
-      "uniqueVisitorsPerDaySum": 7,
-      "views": 7
-    },
-    {
-      "clones": 15219,
-      "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "victron-venus/inverter-desktop",
-      "uniqueClonersPerDaySum": 1006,
-      "uniqueVisitorsPerDaySum": 8,
-      "views": 22
-    },
-    {
-      "clones": 8247,
-      "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "open-ott-play/ottplay-control-server",
-      "uniqueClonersPerDaySum": 986,
-      "uniqueVisitorsPerDaySum": 8,
-      "views": 17
-    },
-    {
-      "clones": 8197,
-      "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "open-ott-play/ottplay-core",
-      "uniqueClonersPerDaySum": 966,
-      "uniqueVisitorsPerDaySum": 21,
-      "views": 45
-    },
-    {
-      "clones": 7249,
-      "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "4alvit/mcp-venus-os",
-      "uniqueClonersPerDaySum": 946,
-      "uniqueVisitorsPerDaySum": 6,
-      "views": 23
-    },
-    {
-      "clones": 5785,
-      "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "4alvit/solar-forecast-langgraph",
-      "uniqueClonersPerDaySum": 914,
-      "uniqueVisitorsPerDaySum": 3,
-      "views": 8
-    },
-    {
-      "clones": 5217,
-      "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "ha-homelab/ha-desloc",
-      "uniqueClonersPerDaySum": 900,
-      "uniqueVisitorsPerDaySum": 7,
-      "views": 19
-    },
-    {
-      "clones": 8324,
-      "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "victron-venus/inverter-dashboard",
-      "uniqueClonersPerDaySum": 895,
-      "uniqueVisitorsPerDaySum": 4,
-      "views": 17
-    },
-    {
-      "clones": 7233,
-      "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "victron-venus/dbus-ev",
-      "uniqueClonersPerDaySum": 868,
-      "uniqueVisitorsPerDaySum": 14,
-      "views": 15
-    },
-    {
-      "clones": 7048,
-      "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "4alvit/amazon-echo-home-voice",
-      "uniqueClonersPerDaySum": 862,
-      "uniqueVisitorsPerDaySum": 8,
-      "views": 29
-    },
-    {
-      "clones": 5895,
-      "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "ha-homelab/ha-desloc-card",
-      "uniqueClonersPerDaySum": 860,
+      "uniqueClonersPerDaySum": 1072,
       "uniqueVisitorsPerDaySum": 6,
       "views": 6
     },
     {
-      "clones": 5169,
+      "clones": 9235,
       "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "victron-venus/inverter-gateway",
-      "uniqueClonersPerDaySum": 856,
-      "uniqueVisitorsPerDaySum": 4,
-      "views": 4
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "open-ott-play/ottplay-control-server",
+      "uniqueClonersPerDaySum": 1062,
+      "uniqueVisitorsPerDaySum": 12,
+      "views": 23
     },
     {
-      "clones": 4797,
+      "clones": 6251,
       "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repo": "open-ott-play/ottplay-lg",
-      "uniqueClonersPerDaySum": 849,
-      "uniqueVisitorsPerDaySum": 35,
-      "views": 103
+      "uniqueClonersPerDaySum": 1009,
+      "uniqueVisitorsPerDaySum": 39,
+      "views": 117
     },
     {
-      "clones": 6012,
+      "clones": 9031,
       "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "open-ott-play/ottplay-core",
+      "uniqueClonersPerDaySum": 1006,
+      "uniqueVisitorsPerDaySum": 21,
+      "views": 47
+    },
+    {
+      "clones": 8187,
+      "days": 14,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "4alvit/mcp-venus-os",
+      "uniqueClonersPerDaySum": 991,
+      "uniqueVisitorsPerDaySum": 6,
+      "views": 23
+    },
+    {
+      "clones": 14057,
+      "days": 14,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "victron-venus/inverter-desktop",
+      "uniqueClonersPerDaySum": 958,
+      "uniqueVisitorsPerDaySum": 8,
+      "views": 14
+    },
+    {
+      "clones": 6175,
+      "days": 14,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "4alvit/solar-forecast-langgraph",
+      "uniqueClonersPerDaySum": 952,
+      "uniqueVisitorsPerDaySum": 4,
+      "views": 11
+    },
+    {
+      "clones": 7825,
+      "days": 14,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "4alvit/amazon-echo-home-voice",
+      "uniqueClonersPerDaySum": 931,
+      "uniqueVisitorsPerDaySum": 8,
+      "views": 29
+    },
+    {
+      "clones": 5595,
+      "days": 14,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "ha-homelab/ha-desloc",
+      "uniqueClonersPerDaySum": 928,
+      "uniqueVisitorsPerDaySum": 7,
+      "views": 19
+    },
+    {
+      "clones": 6409,
+      "days": 14,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "ha-homelab/ha-desloc-card",
+      "uniqueClonersPerDaySum": 905,
+      "uniqueVisitorsPerDaySum": 5,
+      "views": 5
+    },
+    {
+      "clones": 9760,
+      "days": 14,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "victron-venus/inverter-dashboard",
+      "uniqueClonersPerDaySum": 902,
+      "uniqueVisitorsPerDaySum": 4,
+      "views": 17
+    },
+    {
+      "clones": 6672,
+      "days": 14,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repo": "4alvit/fastapi-mqtt-gateway",
-      "uniqueClonersPerDaySum": 843,
+      "uniqueClonersPerDaySum": 901,
       "uniqueVisitorsPerDaySum": 2,
       "views": 3
     },
     {
-      "clones": 6043,
+      "clones": 8114,
       "days": 14,
-      "first": "2026-12-10",
-      "last": "2026-12-23",
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "victron-venus/inverter-control",
+      "uniqueClonersPerDaySum": 873,
+      "uniqueVisitorsPerDaySum": 5,
+      "views": 7
+    },
+    {
+      "clones": 6175,
+      "days": 14,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repo": "victron-venus/inverter-monitoring",
-      "uniqueClonersPerDaySum": 839,
+      "uniqueClonersPerDaySum": 862,
       "uniqueVisitorsPerDaySum": 7,
       "views": 7
     },
     {
-      "clones": 6715,
+      "clones": 6019,
       "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "victron-venus/inverter-control",
-      "uniqueClonersPerDaySum": 837,
-      "uniqueVisitorsPerDaySum": 3,
-      "views": 3
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "victron-venus/integration-tests",
+      "uniqueClonersPerDaySum": 848,
+      "uniqueVisitorsPerDaySum": 0,
+      "views": 0
     },
     {
-      "clones": 7924,
+      "clones": 6732,
       "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "ha-homelab/ha-echo-show-5",
-      "uniqueClonersPerDaySum": 830,
-      "uniqueVisitorsPerDaySum": 100,
-      "views": 120
-    },
-    {
-      "clones": 6561,
-      "days": 14,
-      "first": "2026-12-10",
-      "last": "2026-12-23",
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repo": "4alvit/iot-project-builder-profile",
-      "uniqueClonersPerDaySum": 829,
+      "uniqueClonersPerDaySum": 847,
       "uniqueVisitorsPerDaySum": 10,
       "views": 10
     },
     {
-      "clones": 5755,
+      "clones": 6416,
       "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "victron-venus/dbus-tasmota-pv",
+      "uniqueClonersPerDaySum": 843,
+      "uniqueVisitorsPerDaySum": 36,
+      "views": 37
+    },
+    {
+      "clones": 8386,
+      "days": 14,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "ha-homelab/ha-echo-show-5",
+      "uniqueClonersPerDaySum": 841,
+      "uniqueVisitorsPerDaySum": 112,
+      "views": 133
+    },
+    {
+      "clones": 5446,
+      "days": 14,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "victron-venus/inverter-gateway",
+      "uniqueClonersPerDaySum": 839,
+      "uniqueVisitorsPerDaySum": 5,
+      "views": 5
+    },
+    {
+      "clones": 7317,
+      "days": 14,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
+      "repo": "4alvit/energy-data-rag-pipeline",
+      "uniqueClonersPerDaySum": 833,
+      "uniqueVisitorsPerDaySum": 10,
+      "views": 43
+    },
+    {
+      "clones": 6171,
+      "days": 14,
+      "first": "2026-12-11",
+      "last": "2026-12-24",
       "repo": "victron-venus/dbus-virtual-battery",
-      "uniqueClonersPerDaySum": 816,
+      "uniqueClonersPerDaySum": 821,
       "uniqueVisitorsPerDaySum": 8,
       "views": 8
-    },
-    {
-      "clones": 5539,
-      "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "victron-venus/dbus-tasmota-pv",
-      "uniqueClonersPerDaySum": 811,
-      "uniqueVisitorsPerDaySum": 35,
-      "views": 36
-    },
-    {
-      "clones": 5380,
-      "days": 14,
-      "first": "2026-12-09",
-      "last": "2026-12-22",
-      "repo": "victron-venus/integration-tests",
-      "uniqueClonersPerDaySum": 809,
-      "uniqueVisitorsPerDaySum": 1,
-      "views": 1
     }
   ],
   "totals": {
-    "clones": 455140,
+    "clones": 489672,
     "repos": 99,
-    "uniqueClonersPerDaySum": 62456,
-    "uniqueVisitorsPerDaySum": 1641,
-    "views": 3466
+    "uniqueClonersPerDaySum": 65526,
+    "uniqueVisitorsPerDaySum": 1724,
+    "views": 3599
   },
   "windowDays": 14
 }
